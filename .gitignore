@@ -1,0 +1,26 @@
+# Toolchain & build artifacts
+.toolchain/
+native/godot-cpp/
+build/
+.sconsign.dblite
+*.o
+*.os
+*.obj
+*.a
+*.lib
+*.exp
+*.pdb
+
+# Godot local cache & exports
+game/.godot/
+game/export_presets.cfg
+exports/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Godot (voltbreak)
+voltbreak/.godot/
+*.translation.tmp

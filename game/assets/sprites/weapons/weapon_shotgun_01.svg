@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 32" width="96" height="32">
+  <defs>
+    <linearGradient id="shotgunRust" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#b56338"/>
+      <stop offset="50%" stop-color="#8a4b2a"/>
+      <stop offset="100%" stop-color="#5c301a"/>
+    </linearGradient>
+    <linearGradient id="shotgunSteel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7c8b90"/>
+      <stop offset="50%" stop-color="#5d686d"/>
+      <stop offset="100%" stop-color="#353c40"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Subtle (+x, +y) shadow -->
+  <path d="M17,12.5 L35,12.5 L35,11 L57,11 L57,12.5 L86,12.5 L86,20.5 L57,20.5 L57,22 L35,22 L35,20.5 L17,20.5 Z" fill="#14171a" fill-opacity="0.32"/>
+
+  <!-- Sturdy rust/polymer buttstock (x=16..35) -->
+  <g stroke="#1b1c1e" stroke-width="2" stroke-opacity="0.7" stroke-linejoin="round">
+    <path d="M16,12 L35,12.5 L35,19.5 L16,20 C14.5,20 14.5,12 16,12 Z" fill="url(#shotgunRust)"/>
+    <!-- Rubber recoil pad -->
+    <rect x="15" y="12" width="3.5" height="8" rx="1" fill="#1b1c1e" stroke-width="1"/>
+  </g>
+
+  <!-- Chunky steel receiver (x=35..56) -->
+  <g stroke="#1b1c1e" stroke-width="2" stroke-opacity="0.7" stroke-linejoin="round">
+    <rect x="35" y="10.5" width="21" height="11" rx="2" fill="url(#shotgunSteel)"/>
+    <!-- Side shell saddle / rust accent -->
+    <rect x="39" y="19.5" width="11" height="3.5" rx="1" fill="#a0522d" stroke-width="1.2"/>
+    <!-- Top bead rib -->
+    <rect x="38" y="14.5" width="16" height="3" rx="1" fill="#2c3136" stroke-width="1"/>
+  </g>
+
+  <!-- Thicker heavy barrel + offset under-tube magazine + pump forend -->
+  <g stroke="#1b1c1e" stroke-width="2" stroke-opacity="0.7" stroke-linejoin="round">
+    <!-- Under-tube magazine hint slightly offset (+Y) -->
+    <rect x="56" y="16" width="24" height="4.5" rx="1.5" fill="#434b4f"/>
+    <!-- Main thicker 12-gauge barrel -->
+    <rect x="56" y="12.5" width="29" height="5.5" rx="1.5" fill="url(#shotgunSteel)"/>
+    <!-- Wide flared pump forend (rust polymer) -->
+    <rect x="58" y="11" width="16" height="10" rx="2.5" fill="url(#shotgunRust)"/>
+    <!-- Pump grip ridges -->
+    <path d="M62,12 L62,20 M66,12 L66,20 M70,12 L70,20" fill="none" stroke="#1b1c1e" stroke-width="1.2" stroke-opacity="0.6"/>
+    <!-- Barrel clamp & amber front sight bead -->
+    <rect x="78" y="12" width="3" height="8" rx="0.8" fill="#2c3136" stroke-width="1.2"/>
+    <circle cx="83.5" cy="15.2" r="1.2" fill="#f0a030" stroke="none"/>
+  </g>
+
+  <path d="M37,11.5 L54,11.5" fill="none" stroke="#e8e2d0" stroke-width="1" stroke-opacity="0.35" stroke-linecap="round"/>
+</svg>

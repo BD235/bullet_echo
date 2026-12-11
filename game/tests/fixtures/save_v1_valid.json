@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "save_id": "fixture_profile",
+  "created_at_utc": "2026-01-01T00:00:00Z",
+  "updated_at_utc": "2026-01-01T00:00:00Z",
+  "wallet": {
+    "coins": 1000
+  },
+  "selection": {
+    "mode_id": "battle_royale",
+    "hero_id": "hero_scout",
+    "primary_weapon_id": "weapon_smg_01",
+    "alternate_weapon_id": "weapon_rifle_01",
+    "cosmetic_id": ""
+  },
+  "unlocks": {
+    "hero_ids": ["hero_scout"],
+    "weapon_ids": ["weapon_rifle_01", "weapon_smg_01"],
+    "cosmetic_ids": []
+  },
+  "hero_progress": {
+    "hero_scout": {
+      "level": 1,
+      "upgrade_points": 0
+    }
+  },
+  "weapon_progress": {
+    "weapon_rifle_01": { "level": 1 },
+    "weapon_smg_01": { "level": 1 }
+  },
+  "statistics": {
+    "matches_played": 2,
+    "matches_won": 1,
+    "eliminations": 5,
+    "total_play_time_seconds": 360
+  },
+  "missions": {
+    "completed_ids": []
+  },
+  "settings": {
+    "master_volume": 1.0,
+    "music_volume": 0.7,
+    "sfx_volume": 1.0,
+    "ui_volume": 1.0,
+    "vibration_enabled": true,
+    "aim_sensitivity": 1.0,
+    "joystick_scale": 1.0,
+    "dead_zone": 0.15,
+    "button_opacity": 0.85,
+    "left_handed_layout": false,
+    "aim_assist": true,
+    "auto_fire": false,
+    "target_fps": 60,
+    "language": "en"
+  }
+}

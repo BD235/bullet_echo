@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 8" width="32" height="8">
+  <defs>
+    <linearGradient id="tracerOuter" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f0a030" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#f0a030" stop-opacity="0.55"/>
+      <stop offset="85%" stop-color="#f2c14e" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="tracerCore" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f0a030" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#f0a030" stop-opacity="0.85"/>
+      <stop offset="75%" stop-color="#ffe084" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <!-- Soft outer amber glow -->
+  <ellipse cx="18" cy="4" rx="14" ry="3.5" fill="url(#tracerOuter)" fill-opacity="0.5"/>
+  <!-- Crisp tapered tracer bolt pointing +X -->
+  <polygon points="1,4 27,1.5 31.5,4 27,6.5" fill="url(#tracerCore)"/>
+  <!-- Hot white leading core -->
+  <polygon points="14,4 27,2.6 31,4 27,5.4" fill="#ffffff"/>
+</svg>

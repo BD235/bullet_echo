@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "abilities": [
+    {
+      "id": "ability_scout_echo",
+      "display_name": "Echo Sense",
+      "desc_key": "AB_ECHO_DESC",
+      "duration_ms": 5000,
+      "cooldown_ms": 20000,
+      "effect_type": "hearing_boost",
+      "effect_magnitude": 1.6,
+      "sound_intensity": 10.0,
+      "visibility_effect": false,
+      "cancel_policy": "none",
+      "icon": "res://assets/ui/icons/ui_ability_echo.svg"
+    },
+    {
+      "id": "ability_assault_drill",
+      "display_name": "Combat Drill",
+      "desc_key": "AB_DRILL_DESC",
+      "duration_ms": 4000,
+      "cooldown_ms": 18000,
+      "effect_type": "reload_spread_boost",
+      "effect_magnitude": 0.5,
+      "sound_intensity": 15.0,
+      "visibility_effect": false,
+      "cancel_policy": "none",
+      "icon": "res://assets/ui/icons/ui_ability_drill.svg"
+    },
+    {
+      "id": "ability_bulwark_brace",
+      "display_name": "Iron Brace",
+      "desc_key": "AB_BRACE_DESC",
+      "duration_ms": 3000,
+      "cooldown_ms": 22000,
+      "effect_type": "damage_reduction",
+      "effect_magnitude": 0.5,
+      "sound_intensity": 20.0,
+      "visibility_effect": false,
+      "cancel_policy": "none",
+      "icon": "res://assets/ui/icons/ui_ability_brace.svg"
+    },
+    {
+      "id": "ability_marksman_focus",
+      "display_name": "Long Optic",
+      "desc_key": "AB_FOCUS_DESC",
+      "duration_ms": 5000,
+      "cooldown_ms": 22000,
+      "effect_type": "range_vision_boost",
+      "effect_magnitude": 1.3,
+      "sound_intensity": 10.0,
+      "visibility_effect": true,
+      "cancel_policy": "none",
+      "icon": "res://assets/ui/icons/ui_ability_focus.svg"
+    },
+    {
+      "id": "ability_ghost_hush",
+      "display_name": "Ash Shroud",
+      "desc_key": "AB_HUSH_DESC",
+      "duration_ms": 5000,
+      "cooldown_ms": 22000,
+      "effect_type": "stealth_noise",
+      "effect_magnitude": 0.25,
+      "sound_intensity": 5.0,
+      "visibility_effect": false,
+      "cancel_policy": "on_fire",
+      "icon": "res://assets/ui/icons/ui_ability_hush.svg"
+    }
+  ]
+}

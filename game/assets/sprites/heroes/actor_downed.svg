@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
+  <defs>
+    <radialGradient id="downedShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#14171a" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#14171a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="downedArmor" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6b6a63"/>
+      <stop offset="100%" stop-color="#3c3f42"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Ground shadow (+x, +y) -->
+  <ellipse cx="50" cy="51" rx="28" ry="20" fill="url(#downedShadow)"/>
+
+  <!-- Tucked slumped legs/boots -->
+  <g stroke="#1b1c1e" stroke-width="2" stroke-opacity="0.7" stroke-linejoin="round">
+    <path d="M25,49 L35,44 L39,51 L28,57 C25,58 23,56 23,53 Z" fill="#3a3d40"/>
+    <path d="M28,58 L39,52 L44,58 L34,65 C30,66 28,63 28,60 Z" fill="#2e3134"/>
+  </g>
+
+  <!-- Slumped pack & armored torso -->
+  <g stroke="#1b1c1e" stroke-width="2" stroke-opacity="0.7" stroke-linejoin="round">
+    <!-- Pack -->
+    <rect x="33" y="34" width="16" height="22" rx="5" fill="#4d4c47"/>
+    <rect x="36" y="38" width="9" height="12" rx="2" fill="#6b4634" stroke-width="1.2"/>
+    <!-- Slumped torso -->
+    <path d="M40,32 C50,30 59,34 62,42 L61,55 C57,62 47,63 39,58 Z" fill="url(#downedArmor)"/>
+    <!-- Collapsed arm curled forward -->
+    <path d="M53,36 C61,38 66,44 66,52 L60,54 C59,48 56,44 50,42 Z" fill="#5d5c55"/>
+    <circle cx="62" cy="53" r="3.5" fill="#2c3034"/>
+  </g>
+
+  <!-- Tilted helmet / head resting sideways -->
+  <g stroke="#1b1c1e" stroke-width="2" stroke-opacity="0.7" stroke-linejoin="round">
+    <circle cx="57" cy="48" r="10.5" fill="#596266"/>
+    <!-- Dimmed visor slit -->
+    <path d="M62,43 L66,46 L65,52 L61,53 Z" fill="#14171a" stroke-width="1.2"/>
+    <rect x="63" y="46" width="2" height="5" rx="0.8" fill="#8a4b2a" fill-opacity="0.8" stroke="none"/>
+  </g>
+
+  <!-- Subtle top-left highlight -->
+  <path d="M49,42 C53,39 58,39 62,41" fill="none" stroke="#e8e2d0" stroke-width="1.3" stroke-opacity="0.25" stroke-linecap="round"/>
+</svg>

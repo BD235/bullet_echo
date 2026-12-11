@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 96" width="384" height="96">
+  <defs>
+    <linearGradient id="bootGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4e565a"/>
+      <stop offset="100%" stop-color="#262a2d"/>
+    </linearGradient>
+    <linearGradient id="legGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6b6a63"/>
+      <stop offset="100%" stop-color="#45443f"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Frame 0 (center 48, 48): Neutral stance -->
+  <g transform="translate(48, 48)" stroke="#1b1c1e" stroke-width="2" stroke-opacity="0.7" stroke-linejoin="round">
+    <!-- Left leg / boot (top, -Y) -->
+    <rect x="-8" y="-14" width="15" height="9" rx="3.5" fill="url(#legGrad)"/>
+    <path d="M-2,-14 L11,-13 C14,-13 15,-11 15,-9.5 C15,-8 14,-6 11,-6 L-2,-5 Z" fill="url(#bootGrad)"/>
+    <rect x="2" y="-13" width="4" height="7" rx="1.5" fill="#6d7b80" stroke-width="1.2"/>
+    <!-- Right leg / boot (bottom, +Y) -->
+    <rect x="-8" y="5" width="15" height="9" rx="3.5" fill="url(#legGrad)"/>
+    <path d="M-2,5 L11,6 C14,6 15,8 15,9.5 C15,11 14,13 11,13 L-2,14 Z" fill="url(#bootGrad)"/>
+    <rect x="2" y="6" width="4" height="7" rx="1.5" fill="#556166" stroke-width="1.2"/>
+  </g>
+
+  <!-- Frame 1 (center 144, 48): Left forward (+X), Right back (-X) -->
+  <g transform="translate(144, 48)" stroke="#1b1c1e" stroke-width="2" stroke-opacity="0.7" stroke-linejoin="round">
+    <!-- Left leg forward -->
+    <rect x="-2" y="-14" width="19" height="9" rx="3.5" fill="url(#legGrad)"/>
+    <path d="M9,-14 L23,-13 C26,-13 27,-11 27,-9.5 C27,-8 26,-6 23,-6 L9,-5 Z" fill="url(#bootGrad)"/>
+    <rect x="12" y="-13" width="4.5" height="7" rx="1.5" fill="#6d7b80" stroke-width="1.2"/>
+    <!-- Right leg back -->
+    <rect x="-18" y="5" width="18" height="9" rx="3.5" fill="url(#legGrad)"/>
+    <path d="M-13,5 L0,6 C3,6 4,8 4,9.5 C4,11 3,13 0,13 L-13,14 Z" fill="url(#bootGrad)"/>
+    <rect x="-8" y="6" width="4.5" height="7" rx="1.5" fill="#556166" stroke-width="1.2"/>
+  </g>
+
+  <!-- Frame 2 (center 240, 48): Neutral passing stance -->
+  <g transform="translate(240, 48)" stroke="#1b1c1e" stroke-width="2" stroke-opacity="0.7" stroke-linejoin="round">
+    <!-- Left leg -->
+    <rect x="-7" y="-14" width="15" height="9" rx="3.5" fill="url(#legGrad)"/>
+    <path d="M-1,-14 L12,-13 C15,-13 16,-11 16,-9.5 C16,-8 15,-6 12,-6 L-1,-5 Z" fill="url(#bootGrad)"/>
+    <rect x="3" y="-13" width="4" height="7" rx="1.5" fill="#6d7b80" stroke-width="1.2"/>
+    <!-- Right leg -->
+    <rect x="-9" y="5" width="15" height="9" rx="3.5" fill="url(#legGrad)"/>
+    <path d="M-3,5 L10,6 C13,6 14,8 14,9.5 C14,11 13,13 10,13 L-3,14 Z" fill="url(#bootGrad)"/>
+    <rect x="1" y="6" width="4" height="7" rx="1.5" fill="#556166" stroke-width="1.2"/>
+  </g>
+
+  <!-- Frame 3 (center 336, 48): Right forward (+X), Left back (-X) -->
+  <g transform="translate(336, 48)" stroke="#1b1c1e" stroke-width="2" stroke-opacity="0.7" stroke-linejoin="round">
+    <!-- Left leg back -->
+    <rect x="-18" y="-14" width="18" height="9" rx="3.5" fill="url(#legGrad)"/>
+    <path d="M-13,-14 L0,-13 C3,-13 4,-11 4,-9.5 C4,-8 3,-6 0,-6 L-13,-5 Z" fill="url(#bootGrad)"/>
+    <rect x="-8" y="-13" width="4.5" height="7" rx="1.5" fill="#6d7b80" stroke-width="1.2"/>
+    <!-- Right leg forward -->
+    <rect x="-2" y="5" width="19" height="9" rx="3.5" fill="url(#legGrad)"/>
+    <path d="M9,5 L23,6 C26,6 27,8 27,9.5 C27,11 26,13 23,13 L9,14 Z" fill="url(#bootGrad)"/>
+    <rect x="12" y="6" width="4.5" height="7" rx="1.5" fill="#556166" stroke-width="1.2"/>
+  </g>
+</svg>

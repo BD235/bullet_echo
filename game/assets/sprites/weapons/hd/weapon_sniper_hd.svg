@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 96" width="256" height="96">
+  <defs>
+    <linearGradient id="sniperMetal" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7c8c94"/>
+      <stop offset="50%" stop-color="#4b565d"/>
+      <stop offset="100%" stop-color="#22282c"/>
+    </linearGradient>
+    <linearGradient id="sniperChassis" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6b7365"/>
+      <stop offset="100%" stop-color="#353b32"/>
+    </linearGradient>
+  </defs>
+  <!-- Pistol grip anchor at (88, 48). Long precision marksman rifle -->
+  <path d="M26,44 L86,43 L86,38 L158,38 L158,44 L244,44 L244,55 L158,55 L158,60 L86,60 L86,56 L26,56 Z" fill="#0d1012" fill-opacity="0.34"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <!-- Precision skeleton stock (x=24..84) -->
+    <path d="M24,39 L84,41 L84,55 L24,57 Z" fill="url(#sniperChassis)" stroke="#16171b" stroke-width="3.2"/>
+    <rect x="34" y="44" width="32" height="8" rx="3" fill="#232824" stroke="#16171b" stroke-width="1.8"/>
+    <!-- Precision box magazine -->
+    <rect x="102" y="54" width="18" height="12" rx="2.5" fill="#2d3438" stroke="#16171b" stroke-width="2.2"/>
+    <!-- Long olive-slate chassis & handguard (x=82..166) -->
+    <rect x="82" y="38" width="84" height="20" rx="3.5" fill="url(#sniperChassis)" stroke="#16171b" stroke-width="3.2"/>
+    <!-- Long fluted barrel + heavy muzzle brake (x=166..244) -->
+    <rect x="166" y="43.5" width="60" height="9" rx="2" fill="url(#sniperMetal)" stroke="#16171b" stroke-width="2.6"/>
+    <polygon points="226,39 245,41 245,55 226,57" fill="#465057" stroke="#16171b" stroke-width="2.6"/>
+    <!-- Long-range scope centered over receiver (x=84..136) -->
+    <rect x="86" y="42" width="48" height="12" rx="3" fill="#1e2428" stroke="#16171b" stroke-width="2.2"/>
+    <rect x="124" y="40.5" width="14" height="15" rx="3" fill="#323b42" stroke="#16171b" stroke-width="2.0"/>
+    <circle cx="132" cy="48" r="2.6" fill="#35e0ff"/>
+    <path d="M90,41 L160,41" fill="none" stroke="#e4eef4" stroke-width="1.3" stroke-opacity="0.4"/>
+  </g>
+</svg>

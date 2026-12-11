@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="legThighL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6e756c"/>
+      <stop offset="60%" stop-color="#4e544d"/>
+      <stop offset="100%" stop-color="#2e332f"/>
+    </linearGradient>
+    <linearGradient id="legKneeL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#87949c"/>
+      <stop offset="50%" stop-color="#535f66"/>
+      <stop offset="100%" stop-color="#2a3136"/>
+    </linearGradient>
+    <linearGradient id="legBootL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5c4738"/>
+      <stop offset="55%" stop-color="#3c2d23"/>
+      <stop offset="100%" stop-color="#1e1713"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Combat boot (foremost +X) -->
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <!-- Boot sole rim -->
+    <path d="M58,47 L95,49 C104,50 109,57 108,65 C107,73 101,78 92,79 L58,79 Z" fill="#18191c" stroke="#141518" stroke-width="3.6"/>
+    <!-- Boot upper leather -->
+    <path d="M56,49 L92,51 C100,52 104,57 103,64 C102,71 97,75 89,76 L56,76 Z" fill="url(#legBootL)" stroke="#17181c" stroke-width="2.6"/>
+    <!-- Toe cap reinforcement -->
+    <path d="M84,51 C96,52 103,57 103,64 C103,70 96,75 84,75 C88,68 88,58 84,51 Z" fill="#2c211a" stroke="#17181c" stroke-width="1.6"/>
+    <path d="M88,54 C95,55 99,59 99,63" fill="none" stroke="#d8c8b0" stroke-width="1.4" stroke-opacity="0.38"/>
+    <!-- Boot laces -->
+    <path d="M68,57 L78,57 M67,63 L79,63 M68,69 L78,69" fill="none" stroke="#a68a70" stroke-width="1.6"/>
+  </g>
+
+  <!-- Thigh & wrapped gaiter -->
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M22,50 C34,44 54,45 68,49 L68,77 C54,81 34,82 22,76 C16,70 16,56 22,50 Z" fill="url(#legThighL)" stroke="#17181c" stroke-width="3.2"/>
+    <!-- Cel shadow underside -->
+    <path d="M24,68 C38,73 54,73 66,70 L66,76 C52,80 34,80 22,74 Z" fill="#131618" fill-opacity="0.36"/>
+    <!-- Cloth creases -->
+    <path d="M28,56 C38,59 46,56 54,58 M30,66 C42,68 50,64 58,66" fill="none" stroke="#17181c" stroke-width="1.4" stroke-opacity="0.78"/>
+    <!-- Gaiter wrap straps -->
+    <path d="M48,47 L52,79 M57,48 L60,78" fill="none" stroke="#7d5940" stroke-width="2.6"/>
+    <path d="M48,47 L52,79 M57,48 L60,78" fill="none" stroke="#17181c" stroke-width="1.1"/>
+  </g>
+
+  <!-- Articulated steel knee pad -->
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M52,47 C62,45 73,50 75,63 C73,76 62,81 52,79 C47,71 47,55 52,47 Z" fill="url(#legKneeL)" stroke="#17181c" stroke-width="2.8"/>
+    <path d="M54,52 C61,50 67,54 68,62" fill="none" stroke="#d5e2ea" stroke-width="1.6" stroke-opacity="0.5"/>
+    <circle cx="57" cy="54" r="1.5" fill="#17181c"/>
+    <circle cx="57" cy="72" r="1.5" fill="#17181c"/>
+  </g>
+</svg>

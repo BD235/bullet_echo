@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <radialGradient id="wrenGroundShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0a0c0e" stop-opacity="0.62"/>
+      <stop offset="55%" stop-color="#0d1013" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#0d1013" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="64" cy="64" rx="54" ry="44" fill="url(#wrenGroundShadow)"/>
+</svg>

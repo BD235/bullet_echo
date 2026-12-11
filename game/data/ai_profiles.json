@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "ai_profiles": [
+    {
+      "id": "easy",
+      "decision_interval_ms": 300,
+      "aim_error_degrees": 9.0,
+      "hearing_multiplier": 0.8,
+      "memory_duration_ms": 4000,
+      "search_duration_ms": 5000,
+      "cover_preference": 0.1,
+      "aggression": 0.4,
+      "loot_priority": 0.5,
+      "reaction_time_ms": 450,
+      "sound_precision_px": 160.0
+    },
+    {
+      "id": "normal",
+      "decision_interval_ms": 200,
+      "aim_error_degrees": 5.0,
+      "hearing_multiplier": 1.0,
+      "memory_duration_ms": 6000,
+      "search_duration_ms": 8000,
+      "cover_preference": 0.4,
+      "aggression": 0.6,
+      "loot_priority": 0.5,
+      "reaction_time_ms": 300,
+      "sound_precision_px": 110.0
+    },
+    {
+      "id": "hard",
+      "decision_interval_ms": 120,
+      "aim_error_degrees": 2.5,
+      "hearing_multiplier": 1.2,
+      "memory_duration_ms": 9000,
+      "search_duration_ms": 12000,
+      "cover_preference": 0.7,
+      "aggression": 0.8,
+      "loot_priority": 0.5,
+      "reaction_time_ms": 180,
+      "sound_precision_px": 70.0
+    }
+  ]
+}

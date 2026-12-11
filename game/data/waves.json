@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "waves": [
+    { "wave": 1, "bot_count": 3, "ai_profile": "easy" },
+    { "wave": 2, "bot_count": 4, "ai_profile": "easy" },
+    { "wave": 3, "bot_count": 5, "ai_profile": "normal" },
+    { "wave": 4, "bot_count": 6, "ai_profile": "normal" },
+    { "wave": 5, "bot_count": 7, "ai_profile": "hard" },
+    { "wave": 6, "bot_count": 8, "ai_profile": "hard" }
+  ]
+}

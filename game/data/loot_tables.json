@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "entries": [
+    { "kind": "ammo", "family": "assault", "amount": 30, "weight": 20 },
+    { "kind": "ammo", "family": "smg", "amount": 32, "weight": 20 },
+    { "kind": "ammo", "family": "shotgun", "amount": 6, "weight": 14 },
+    { "kind": "ammo", "family": "sniper", "amount": 5, "weight": 10 },
+    { "kind": "ammo", "family": "lmg", "amount": 40, "weight": 10 },
+    { "kind": "health", "amount": 35, "weight": 18 },
+    { "kind": "armor", "amount": 25, "weight": 14 },
+    { "kind": "coin", "amount": 10, "weight": 8 },
+    { "kind": "weapon", "weapon_id": "weapon_rifle_01", "amount": 30, "weight": 4 },
+    { "kind": "weapon", "weapon_id": "weapon_smg_01", "amount": 32, "weight": 4 },
+    { "kind": "weapon", "weapon_id": "weapon_shotgun_01", "amount": 6, "weight": 3 },
+    { "kind": "weapon", "weapon_id": "weapon_sniper_01", "amount": 5, "weight": 2 },
+    { "kind": "weapon", "weapon_id": "weapon_lmg_01", "amount": 80, "weight": 2 }
+  ]
+}

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bracerR" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#76563f"/>
+      <stop offset="55%" stop-color="#503828"/>
+      <stop offset="100%" stop-color="#2a1d15"/>
+    </linearGradient>
+    <linearGradient id="gloveR" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#444a4f"/>
+      <stop offset="100%" stop-color="#1e2124"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Pivot at elbow (24, 64), hand pistol-grip center at (64, 64) -->
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M18,54 C30,52 44,53 56,56 L56,72 C44,75 30,76 18,74 C14,68 14,60 18,54 Z" fill="url(#bracerR)" stroke="#16171b" stroke-width="3.2"/>
+    <path d="M29,54 L31,74 M39,55 L41,73 M48,56 L50,72" fill="none" stroke="#16171b" stroke-width="1.6" stroke-opacity="0.82"/>
+    <path d="M24,56 L48,57" fill="none" stroke="#e2ceb4" stroke-width="1.2" stroke-opacity="0.3"/>
+    <rect x="48" y="55" width="9" height="18" rx="3" fill="#b55c2b" stroke="#16171b" stroke-width="2"/>
+
+    <!-- Gloved hand on pistol grip (thumb toward -Y inner side) -->
+    <path d="M55,58 C57,54 63,52 70,54 C76,57 77,64 75,68 C71,73 62,74 55,72 Z" fill="url(#gloveR)" stroke="#16171b" stroke-width="3.0"/>
+    <ellipse cx="66" cy="55" rx="6" ry="3.8" fill="#3a4045" stroke="#16171b" stroke-width="1.8"/>
+    <path d="M62,60 L72,60 M62,65 L72,65 M62,69 L70,69" fill="none" stroke="#16171b" stroke-width="1.3"/>
+    <rect x="59" y="59" width="4" height="12" rx="1.5" fill="#707d85" stroke="#16171b" stroke-width="1.2"/>
+  </g>
+</svg>

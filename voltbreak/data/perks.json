@@ -1,0 +1,10 @@
+{
+  "perks": [
+    { "id": "extra_ball", "name": "+1 Ball", "desc": "Every volley fires one more ball.", "max_level": 10, "color": "#ffd23a" },
+    { "id": "electric_bounce", "name": "Electric Bounce", "desc": "Hits arc lightning to nearby blocks.", "max_level": 5, "color": "#2fd4ff" },
+    { "id": "split_shot", "name": "Split Shot", "desc": "Balls may split in two on first block hit.", "max_level": 3, "color": "#b05cff" },
+    { "id": "power_shot", "name": "Power Shot", "desc": "+1 damage on every hit.", "max_level": 5, "color": "#ff7a3a" },
+    { "id": "crit_chance", "name": "Critical Edge", "desc": "+8% crit chance (x2 damage).", "max_level": 5, "color": "#ff4a5a" },
+    { "id": "fire_core", "name": "Fire Core", "desc": "Fire Blast charges 50% faster.", "max_level": 3, "color": "#ff9a2a" }
+  ]
+}

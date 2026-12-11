@@ -1,0 +1,33 @@
+; Voltbreak - Godot project (architecture mirrors Ashline: data-driven JSON, pure sim, adapters, app services)
+config_version=5
+
+[application]
+
+config/name="Voltbreak"
+run/main_scene="res://scenes/boot/boot.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+config/icon="res://icon.svg"
+
+[autoload]
+
+ContentDB="*res://scripts/app/content_db.gd"
+SaveService="*res://scripts/app/save_service.gd"
+SettingsService="*res://scripts/app/settings_service.gd"
+AudioService="*res://scripts/app/audio_service.gd"
+SceneRouter="*res://scripts/app/scene_router.gd"
+
+[display]
+
+window/size/viewport_width=540
+window/size/viewport_height=960
+window/size/window_width_override=405
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+window/handheld/orientation=1
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.03, 0.06, 0.1, 1)

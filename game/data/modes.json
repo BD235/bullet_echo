@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "modes": [
+    {
+      "id": "battle_royale",
+      "title_key": "MODE_BR_TITLE",
+      "desc_key": "MODE_BR_DESC",
+      "bot_count": 15,
+      "faction_mode": "ffa",
+      "zone_enabled": true,
+      "default_ai_profile": "normal",
+      "map_id": "map_ashline_yard"
+    },
+    {
+      "id": "survival",
+      "title_key": "MODE_SURVIVAL_TITLE",
+      "desc_key": "MODE_SURVIVAL_DESC",
+      "bot_count": 0,
+      "faction_mode": "coop_vs_bots",
+      "zone_enabled": false,
+      "default_ai_profile": "normal",
+      "map_id": "map_ashline_yard"
+    },
+    {
+      "id": "mission",
+      "title_key": "MODE_MISSION_TITLE",
+      "desc_key": "MODE_MISSION_DESC",
+      "bot_count": 6,
+      "faction_mode": "coop_vs_bots",
+      "zone_enabled": false,
+      "default_ai_profile": "normal",
+      "map_id": "map_ashline_yard"
+    }
+  ]
+}

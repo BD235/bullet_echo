@@ -1,0 +1,26 @@
+{
+  "board": { "width": 540, "height": 660, "cell": 60, "cols": 9, "rows": 10, "launch_y": 640 },
+  "ball": {
+    "radius": 7, "speed": 900, "fire_interval": 0.075,
+    "min_vertical_ratio": 0.12, "min_aim_elevation": 0.12,
+    "stall_gravity_after": 16, "stall_gravity": 700, "max_age": 60
+  },
+  "start_balls": 5,
+  "balls_per_wave": 1,
+  "max_waves": 50,
+  "boss_every": 10,
+  "perk_every": 3,
+  "start_perk": true,
+  "prefill_rows": 3,
+  "hp": { "base": 1.0, "per_wave": 1.2, "jitter": 0.3, "boss_mult": 10.0 },
+  "spawn": { "block_chance_start": 0.38, "block_chance_end": 0.55, "max_blocks_per_row": 6, "peg_chance": 0.3, "coin_drop_chance": 0.12, "boss_coin_drop": 25 },
+  "crit": { "chance": 0.1, "mult": 2, "per_perk": 0.08 },
+  "score": { "block_break_mult": 5 },
+  "electric": { "range": 120, "range_per_level": 12, "cooldown": 0.12, "max_targets": 4 },
+  "split": { "base_chance": 0.3, "per_level": 0.2, "angle": 0.45 },
+  "special": {
+    "charge_max": 100, "charge_per_hit": 1.0, "charge_per_break": 6.0, "charge_per_peg": 0.5,
+    "fire_radius": 140, "fire_damage_base": 6, "fire_damage_per_wave": 0.8, "fire_core_bonus": 0.5
+  },
+  "peg": { "radius": 9, "explode_radius": 90, "explode_damage_base": 2, "explode_wave_div": 6 }
+}

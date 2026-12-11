@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 96" width="256" height="96">
+  <defs>
+    <linearGradient id="rifleHdSteel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8b99a1"/>
+      <stop offset="50%" stop-color="#5c676e"/>
+      <stop offset="100%" stop-color="#2b3236"/>
+    </linearGradient>
+    <linearGradient id="rifleHdPoly" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#484f54"/>
+      <stop offset="100%" stop-color="#1b1e21"/>
+    </linearGradient>
+  </defs>
+  <!-- Pistol grip anchor at (88, 48). Barrel extends +X to 224 -->
+  <!-- Subtle drop shadow -->
+  <path d="M36,44 L86,43 L86,38 L168,38 L168,44 L226,44 L226,56 L168,56 L168,61 L86,61 L86,56 L36,57 Z" fill="#0d1012" fill-opacity="0.34"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <!-- Collapsible tactical stock (x=34..84) -->
+    <path d="M34,39 L52,39 L56,43 L84,42 L84,54 L56,53 L52,57 L34,57 Z" fill="url(#rifleHdPoly)" stroke="#16171b" stroke-width="3.2"/>
+    <rect x="60" y="45" width="22" height="6" rx="2" fill="#637078" stroke="#16171b" stroke-width="1.6"/>
+    <!-- Angled curved magazine peeking out to right (+Y) -->
+    <polygon points="104,54 120,54 114,72 98,72" fill="#2d3439" stroke="#16171b" stroke-width="2.4"/>
+    <polygon points="101,63 117,63 115,68 99,68" fill="#d87f32" stroke="#16171b" stroke-width="1.2"/>
+    <!-- Angled foregrip (-Y slight cant for left hand around x=122) -->
+    <polygon points="116,38 130,38 134,28 120,28" fill="#3a4147" stroke="#16171b" stroke-width="2.0"/>
+    <!-- Receiver & railed handguard (x=82..172) -->
+    <rect x="82" y="37" width="90" height="22" rx="4" fill="url(#rifleHdSteel)" stroke="#16171b" stroke-width="3.2"/>
+    <rect x="128" y="39" width="42" height="18" rx="3" fill="url(#rifleHdPoly)" stroke="#16171b" stroke-width="2.0"/>
+    <!-- Top Picatinny rail notches -->
+    <path d="M88,43 L166,43" fill="none" stroke="#16171b" stroke-width="2.0" stroke-dasharray="5 3"/>
+    <!-- Holographic optic & amber accent -->
+    <rect x="94" y="41" width="18" height="14" rx="2.5" fill="#262c30" stroke="#16171b" stroke-width="2.0"/>
+    <circle cx="104" cy="48" r="2.6" fill="#f0a030"/>
+    <rect x="148" y="39" width="8" height="18" rx="1.5" fill="#d87f32" stroke="#16171b" stroke-width="1.4"/>
+    <!-- Heavy fluted barrel & three-prong flash hider (x=172..226) -->
+    <rect x="172" y="43" width="38" height="10" rx="2" fill="#343b40" stroke="#16171b" stroke-width="2.8"/>
+    <rect x="210" y="41.5" width="16" height="13" rx="2.5" fill="#6b7880" stroke="#16171b" stroke-width="2.4"/>
+    <path d="M86,40 L166,40" fill="none" stroke="#e2ecf2" stroke-width="1.5" stroke-opacity="0.45"/>
+  </g>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="scoutFullShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0d1012" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#0d1012" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sfCoat" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#707772"/>
+      <stop offset="55%" stop-color="#4e5450"/>
+      <stop offset="100%" stop-color="#2c302e"/>
+    </linearGradient>
+    <linearGradient id="sfSteel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#96a3ab"/>
+      <stop offset="55%" stop-color="#5d6a72"/>
+      <stop offset="100%" stop-color="#2e363b"/>
+    </linearGradient>
+    <linearGradient id="sfHood" x1="15%" y1="15%" x2="85%" y2="85%">
+      <stop offset="0%" stop-color="#848d85"/>
+      <stop offset="50%" stop-color="#5e655f"/>
+      <stop offset="100%" stop-color="#333936"/>
+    </linearGradient>
+    <linearGradient id="sfVisor" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a8f7ff"/>
+      <stop offset="60%" stop-color="#2ad1ec"/>
+      <stop offset="100%" stop-color="#0d5970"/>
+    </linearGradient>
+  </defs>
+
+  <ellipse cx="132" cy="134" rx="76" ry="66" fill="url(#scoutFullShadow)"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <!-- Coat tails -->
+    <path d="M126,84 L82,78 C68,81 56,92 55,107 L66,118 L112,121 Z" fill="url(#sfCoat)" stroke="#16171b" stroke-width="3.4"/>
+    <path d="M126,172 L80,178 C66,175 55,163 54,148 L67,137 L112,135 Z" fill="url(#sfCoat)" stroke="#16171b" stroke-width="3.4"/>
+    <!-- Arms -->
+    <path d="M132,84 C154,84 176,94 196,112 L192,124 C172,110 152,100 130,98 Z" fill="#4f5650" stroke="#16171b" stroke-width="3.2"/>
+    <path d="M130,172 C152,172 174,162 194,144 L190,132 C170,146 150,156 128,158 Z" fill="#484e49" stroke="#16171b" stroke-width="3.2"/>
+    <circle cx="194" cy="118" r="10" fill="#2c3135" stroke="#16171b" stroke-width="2.8"/>
+    <circle cx="192" cy="138" r="10" fill="#282d31" stroke="#16171b" stroke-width="2.8"/>
+    <!-- Backpack & chest rig -->
+    <rect x="68" y="95" width="38" height="66" rx="11" fill="#5e5040" stroke="#16171b" stroke-width="3.4"/>
+    <path d="M100,88 C120,83 144,88 153,104 L156,128 L153,152 C144,168 120,173 100,168 Z" fill="url(#sfSteel)" stroke="#16171b" stroke-width="3.2"/>
+    <!-- Pauldrons -->
+    <path d="M100,72 C116,66 135,70 144,82 C142,92 128,98 112,96 C100,93 96,83 100,72 Z" fill="url(#sfSteel)" stroke="#16171b" stroke-width="3.0"/>
+    <path d="M98,164 C112,158 129,159 140,170 C138,182 124,189 108,186 C97,183 94,173 98,164 Z" fill="url(#sfSteel)" stroke="#16171b" stroke-width="3.0"/>
+    <!-- Scarf & Hood -->
+    <path d="M88,104 C98,84 128,78 152,90 C166,101 170,128 164,146 C154,166 128,176 98,166 Z" fill="#b35327" stroke="#16171b" stroke-width="3.4"/>
+    <path d="M142,103 L167,108 C174,116 175,140 167,148 L142,153 Z" fill="#1b1f23" stroke="#16171b" stroke-width="3.0"/>
+    <path d="M153,108 C163,110 168,116 168,124 L152,124 Z" fill="url(#sfVisor)" stroke="#141518" stroke-width="1.6"/>
+    <path d="M152,132 L168,132 C168,140 163,146 153,148 Z" fill="url(#sfVisor)" stroke="#141518" stroke-width="1.6"/>
+    <path d="M81,128 C82,98 106,82 138,85 C155,88 164,98 162,114 C159,124 159,132 162,142 C164,158 155,168 138,171 C106,174 82,158 81,128 Z" fill="url(#sfHood)" stroke="#16171b" stroke-width="3.6"/>
+    <path d="M137,92 C151,95 161,105 162,128 C161,151 151,161 137,164 C144,151 147,140 147,128 C147,116 144,105 137,92 Z" fill="url(#sfSteel)" stroke="#16171b" stroke-width="2.6"/>
+  </g>
+</svg>

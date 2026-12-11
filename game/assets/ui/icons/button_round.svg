@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <radialGradient id="btnRoundGrad" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#22272c" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#111417" stop-opacity="0.86"/>
+    </radialGradient>
+  </defs>
+  <polygon points="36,10 92,10 118,36 118,92 92,118 36,118 10,92 10,36" fill="url(#btnRoundGrad)" stroke="#e8e2d0" stroke-opacity="0.45" stroke-width="3"/>
+  <circle cx="64" cy="64" r="48" fill="none" stroke="#f0a030" stroke-opacity="0.35" stroke-width="2"/>
+  <path d="M48 16 L80 16 M48 112 L80 112" stroke="#f0a030" stroke-opacity="0.75" stroke-width="3" stroke-linecap="square"/>
+</svg>

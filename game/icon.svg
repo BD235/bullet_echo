@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="plateGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e2328"/>
+      <stop offset="100%" stop-color="#14171a"/>
+    </linearGradient>
+    <linearGradient id="coneGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#35e0ff" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#35e0ff" stop-opacity="0.06"/>
+    </linearGradient>
+  </defs>
+  <polygon points="36,12 220,12 244,36 244,220 220,244 36,244 12,220 12,36" fill="url(#plateGrad)" stroke="#2e353d" stroke-width="6"/>
+  <polygon points="44,22 212,22 234,44 234,212 212,234 44,234 22,212 22,44" fill="none" stroke="#e8e2d0" stroke-opacity="0.14" stroke-width="2"/>
+  <polygon points="84,172 150,42 226,118" fill="url(#coneGrad)"/>
+  <path d="M84 172 L150 42 M84 172 L226 118" stroke="#35e0ff" stroke-opacity="0.55" stroke-width="2.5"/>
+  <polygon points="24,186 232,74 232,96 24,208" fill="#f0a030"/>
+  <polygon points="24,214 140,152 140,160 24,222" fill="#e8e2d0" fill-opacity="0.3"/>
+  <circle cx="84" cy="172" r="24" fill="#14171a" stroke="#e8e2d0" stroke-width="4"/>
+  <circle cx="84" cy="172" r="14" fill="none" stroke="#35e0ff" stroke-width="3"/>
+  <path d="M84 138 L84 152 M84 192 L84 206 M50 172 L64 172 M104 172 L118 172" stroke="#e8e2d0" stroke-width="3.5" stroke-linecap="square"/>
+  <circle cx="84" cy="172" r="5" fill="#f0a030"/>
+</svg>

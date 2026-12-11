@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <radialGradient id="ghostAura" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#e04f3e" stop-opacity="0.28"/>
+      <stop offset="65%" stop-color="#f0a030" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#f0a030" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Subtle tactical ping aura -->
+  <circle cx="32" cy="32" r="28" fill="url(#ghostAura)"/>
+
+  <!-- Faint silhouette ghost inside -->
+  <g opacity="0.45">
+    <!-- Tactical shoulder/torso ghost -->
+    <path d="M 19 42 C 19 33, 25 30, 32 30 C 39 30, 45 33, 45 42 Z" fill="#f0a030" stroke="#1b1c1e" stroke-opacity="0.65" stroke-width="1.5"/>
+    <!-- Helmet/head ghost -->
+    <circle cx="32" cy="23" r="6" fill="#e04f3e" stroke="#1b1c1e" stroke-opacity="0.65" stroke-width="1.5"/>
+  </g>
+
+  <!-- Broken amber/red diamond reticle (45 deg corner brackets) -->
+  <!-- Dark backing stroke for legibility on light/dark floors -->
+  <g fill="none" stroke="#1b1c1e" stroke-opacity="0.7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 24 14 L 32 6 L 40 14"/>
+    <path d="M 50 24 L 58 32 L 50 40"/>
+    <path d="M 40 50 L 32 58 L 24 50"/>
+    <path d="M 14 40 L 6 32 L 14 24"/>
+  </g>
+
+  <!-- Top & bottom red-alert tips, left & right amber brackets -->
+  <path d="M 24 14 L 32 6 L 40 14" fill="none" stroke="#e04f3e" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 40 50 L 32 58 L 24 50" fill="none" stroke="#e04f3e" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 50 24 L 58 32 L 50 40" fill="none" stroke="#f0a030" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 14 40 L 6 32 L 14 24" fill="none" stroke="#f0a030" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Small center crosshair ticks -->
+  <path d="M 32 13 L 32 16 M 32 48 L 32 51 M 13 32 L 16 32 M 48 32 L 51 32" stroke="#f2c14e" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+</svg>

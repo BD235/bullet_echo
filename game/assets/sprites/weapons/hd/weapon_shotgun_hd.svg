@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 96" width="256" height="96">
+  <defs>
+    <linearGradient id="shotWood" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9e6238"/>
+      <stop offset="60%" stop-color="#6c3f21"/>
+      <stop offset="100%" stop-color="#3c2111"/>
+    </linearGradient>
+    <linearGradient id="shotSteel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#87949c"/>
+      <stop offset="100%" stop-color="#31383d"/>
+    </linearGradient>
+  </defs>
+  <!-- Pistol grip anchor at (88, 48). Heavy pump-action combat shotgun -->
+  <path d="M32,44 L86,43 L86,39 L140,39 L140,43 L218,43 L218,56 L140,56 L140,60 L86,60 L86,57 L32,57 Z" fill="#0d1012" fill-opacity="0.34"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <!-- Hardwood & wrapped buttstock (x=30..86) -->
+    <path d="M30,41 L86,42 L86,54 L30,56 Z" fill="url(#shotWood)" stroke="#16171b" stroke-width="3.2"/>
+    <!-- Receiver with side shell saddle (x=82..136) -->
+    <rect x="82" y="38" width="54" height="20" rx="4" fill="url(#shotSteel)" stroke="#16171b" stroke-width="3.2"/>
+    <rect x="92" y="54" width="28" height="7" rx="2" fill="#a84028" stroke="#16171b" stroke-width="1.8"/>
+    <path d="M98,55 L98,60 M106,55 L106,60 M114,55 L114,60" fill="none" stroke="#f0a030" stroke-width="2.2"/>
+    <!-- Twin tube & heavy barrel (x=136..218) -->
+    <rect x="136" y="42" width="82" height="12" rx="2.5" fill="#32383d" stroke="#16171b" stroke-width="2.8"/>
+    <!-- Ribbed pump forend around x=120..160 (handguard centered at ~128 -> +40 or +32 ahead) -->
+    <rect x="116" y="39" width="44" height="18" rx="4" fill="url(#shotWood)" stroke="#16171b" stroke-width="2.8"/>
+    <path d="M124,41 L124,55 M132,41 L132,55 M140,41 L140,55 M148,41 L148,55" fill="none" stroke="#16171b" stroke-width="1.8"/>
+    <rect x="208" y="41" width="10" height="14" rx="2" fill="#7c8a92" stroke="#16171b" stroke-width="2.2"/>
+    <path d="M88,40 L132,40" fill="none" stroke="#e4eef4" stroke-width="1.5" stroke-opacity="0.45"/>
+  </g>
+</svg>

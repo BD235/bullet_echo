@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="braceGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8ab4db"/>
+      <stop offset="100%" stop-color="#366294"/>
+    </linearGradient>
+  </defs>
+  <polygon points="32,7 54,15 51,37 32,57 13,37 10,15" fill="url(#braceGrad)" stroke="#e8e2d0" stroke-width="3"/>
+  <polygon points="32,14 46,20 44,34 32,48 20,34 18,20" fill="#14171a" fill-opacity="0.45" stroke="#4aa3ff" stroke-width="2"/>
+  <path d="M22 28 L42 28 M24 35 L40 35" stroke="#e8e2d0" stroke-width="3" stroke-linecap="square"/>
+</svg>

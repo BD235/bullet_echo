@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "start_coins": 500,
+  "rewards": {
+    "base_completion": 50,
+    "win_bonus": 100,
+    "per_elimination": 10,
+    "elimination_cap": 10,
+    "per_survival_minute": 5,
+    "survival_minute_cap": 25,
+    "per_wave_cleared": 15,
+    "per_objective_completed": 30,
+    "first_mission_bonus": 100,
+    "match_coin_pickup_cap": 50
+  },
+  "hero_upgrade_costs": [300, 600, 1000, 1500],
+  "weapon_upgrade_costs": [200, 400, 700, 1100],
+  "cosmetics": [
+    { "id": "skin_ash_slate", "name_key": "SKIN_ASH_SLATE", "cost": 400, "tint": "#c8d0d6" },
+    { "id": "skin_rust_raider", "name_key": "SKIN_RUST_RAIDER", "cost": 400, "tint": "#e8986b" },
+    { "id": "skin_amber_watch", "name_key": "SKIN_AMBER_WATCH", "cost": 400, "tint": "#f5c56b" },
+    { "id": "skin_frost_yard", "name_key": "SKIN_FROST_YARD", "cost": 400, "tint": "#8cd4e8" },
+    { "id": "skin_moss_stalker", "name_key": "SKIN_MOSS_STALKER", "cost": 400, "tint": "#8fbf7c" }
+  ],
+  "ads": {
+    "rewarded_ad_daily_cap": 5,
+    "interstitial_every_n_matches": 3,
+    "never_on_first_launch": true
+  }
+}

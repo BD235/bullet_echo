@@ -1,0 +1,8 @@
+{
+  "pegs": [
+    { "id": "blue", "color": "#3aa0ff", "weight": 6, "effect": "score", "value": 12 },
+    { "id": "red", "color": "#ff4a4a", "weight": 2, "effect": "explode", "value": 12 },
+    { "id": "purple", "color": "#b05cff", "weight": 2, "effect": "split", "value": 12 },
+    { "id": "yellow", "color": "#ffd23a", "weight": 2, "effect": "coin", "value": 12 }
+  ]
+}

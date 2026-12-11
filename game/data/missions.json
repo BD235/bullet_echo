@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "missions": [
+    {
+      "id": "mission_relay_01",
+      "title_key": "MISSION_RELAY_TITLE",
+      "desc_key": "MISSION_RELAY_DESC",
+      "map_id": "map_ashline_yard",
+      "bot_count": 6,
+      "ai_profile": "normal",
+      "objectives": ["relay_hold", "retrieve_cache", "extract"]
+    }
+  ]
+}

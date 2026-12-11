@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
+  <defs>
+    <radialGradient id="marksmanShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#14171a" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#14171a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="dusterCoat" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#847b6c"/>
+      <stop offset="55%" stop-color="#6b6a63"/>
+      <stop offset="100%" stop-color="#474640"/>
+    </linearGradient>
+    <linearGradient id="marksmanCap" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#768489"/>
+      <stop offset="100%" stop-color="#485054"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Ground shadow (+x, +y) -->
+  <ellipse cx="49" cy="50" rx="27" ry="22" fill="url(#marksmanShadow)"/>
+
+  <!-- Sweeping duster coat tails (-X) -->
+  <g stroke="#1b1c1e" stroke-width="2" stroke-opacity="0.7" stroke-linejoin="round">
+    <path d="M18,40 C26,35 35,34 42,35 L42,61 C35,62 26,61 18,56 L22,48 Z" fill="#5d5c55"/>
+    <path d="M23,44 L36,44 L36,52 L23,52 Z" fill="#8a4b2a" stroke-width="1.2"/>
+  </g>
+
+  <!-- Steady braced arms forward (+X) -->
+  <g stroke="#1b1c1e" stroke-width="2" stroke-opacity="0.7" stroke-linejoin="round">
+    <!-- Left support arm extended slightly further for long rifle -->
+    <path d="M47,34 C57,34 65,38 73,43 L74,47 L67,48 L59,42 L47,40 Z" fill="#6b6a63"/>
+    <!-- Right trigger arm -->
+    <path d="M47,62 C55,62 62,58 68,54 L70,50 L64,49 L57,54 L47,56 Z" fill="#55544e"/>
+    <circle cx="72" cy="45" r="3.8" fill="#2c3034"/>
+    <circle cx="68" cy="52" r="3.8" fill="#25282c"/>
+  </g>
+
+  <!-- Slim duster shoulders & collar -->
+  <g stroke="#1b1c1e" stroke-width="2" stroke-opacity="0.7" stroke-linejoin="round">
+    <path d="M34,33 C43,31 52,33 57,38 L59,48 L57,58 C52,63 43,65 34,63 Z" fill="url(#dusterCoat)"/>
+    <!-- Upturned rust-trimmed coat collar -->
+    <path d="M35,36 C42,34 48,35 51,38 L49,48 L51,58 C48,61 42,62 35,60 Z" fill="#8a4b2a"/>
+  </g>
+
+  <!-- Tactical cap + optics goggles -->
+  <g stroke="#1b1c1e" stroke-width="2" stroke-opacity="0.7" stroke-linejoin="round">
+    <!-- Cap brim facing +X -->
+    <path d="M53,40 C61,41 65,44 65,48 C65,52 61,55 53,56 Z" fill="#3a4145"/>
+    <!-- Cap crown -->
+    <circle cx="47" cy="48" r="12" fill="url(#marksmanCap)"/>
+    <!-- Dual optics goggle lenses protruding over brim -->
+    <rect x="55" y="42" width="6" height="4.5" rx="1.5" fill="#14171a" stroke-width="1.2"/>
+    <rect x="55" y="49.5" width="6" height="4.5" rx="1.5" fill="#14171a" stroke-width="1.2"/>
+    <rect x="57" y="43" width="3" height="2.5" rx="0.8" fill="#35e0ff" stroke="none"/>
+    <rect x="57" y="50.5" width="3" height="2.5" rx="0.8" fill="#f0a030" stroke="none"/>
+  </g>
+
+  <!-- Top-left cap highlight -->
+  <path d="M38,41 C42,37 48,36 53,39" fill="none" stroke="#e8e2d0" stroke-width="1.4" stroke-opacity="0.35" stroke-linecap="round"/>
+</svg>

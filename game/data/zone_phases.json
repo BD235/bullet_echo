@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "start_radius": 1500.0,
+  "phases": [
+    {
+      "phase_index": 0,
+      "wait_ms": 40000,
+      "shrink_ms": 25000,
+      "target_center": null,
+      "target_radius": 900.0,
+      "damage_per_second": 2.0
+    },
+    {
+      "phase_index": 1,
+      "wait_ms": 30000,
+      "shrink_ms": 20000,
+      "target_center": null,
+      "target_radius": 550.0,
+      "damage_per_second": 4.0
+    },
+    {
+      "phase_index": 2,
+      "wait_ms": 25000,
+      "shrink_ms": 20000,
+      "target_center": null,
+      "target_radius": 280.0,
+      "damage_per_second": 7.0
+    },
+    {
+      "phase_index": 3,
+      "wait_ms": 20000,
+      "shrink_ms": 15000,
+      "target_center": null,
+      "target_radius": 80.0,
+      "damage_per_second": 12.0
+    },
+    {
+      "phase_index": 4,
+      "wait_ms": 10000,
+      "shrink_ms": 20000,
+      "target_center": null,
+      "target_radius": 0.0,
+      "damage_per_second": 20.0
+    }
+  ]
+}

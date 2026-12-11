@@ -1,0 +1,16 @@
+{
+  "shapes": [
+    { "id": "square", "weight": 4, "unlock_wave": 1 },
+    { "id": "circle", "weight": 5, "unlock_wave": 1 },
+    { "id": "tri_down", "weight": 2, "unlock_wave": 3 },
+    { "id": "tri_up", "weight": 2, "unlock_wave": 3 },
+    { "id": "tri_bl", "weight": 2, "unlock_wave": 5 },
+    { "id": "tri_br", "weight": 2, "unlock_wave": 5 }
+  ],
+  "palette": [
+    { "id": "cyan", "color": "#2fd4ff" },
+    { "id": "gold", "color": "#ffb534" },
+    { "id": "red", "color": "#ff4a5a" },
+    { "id": "purple", "color": "#b05cff" }
+  ]
+}

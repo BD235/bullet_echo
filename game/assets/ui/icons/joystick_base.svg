@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <defs>
+    <radialGradient id="joyBaseGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#14171a" stop-opacity="0.15"/>
+      <stop offset="75%" stop-color="#14171a" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0b0d0f" stop-opacity="0.68"/>
+    </radialGradient>
+  </defs>
+  <circle cx="96" cy="96" r="88" fill="url(#joyBaseGrad)" stroke="#e8e2d0" stroke-opacity="0.28" stroke-width="3"/>
+  <circle cx="96" cy="96" r="74" fill="none" stroke="#f0a030" stroke-opacity="0.2" stroke-width="1.5"/>
+  <path d="M96 12 L96 26 M96 166 L96 180 M12 96 L26 96 M166 96 L180 96" stroke="#e8e2d0" stroke-opacity="0.55" stroke-width="3.5" stroke-linecap="square"/>
+  <circle cx="96" cy="96" r="6" fill="#e8e2d0" fill-opacity="0.3"/>
+</svg>

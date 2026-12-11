@@ -1,0 +1,552 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <!-- Wall bevel & door gradients (top-left lighting) -->
+    <linearGradient id="wallConcreteTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a6a398"/>
+      <stop offset="55%" stop-color="#9a978c"/>
+      <stop offset="100%" stop-color="#8b887d"/>
+    </linearGradient>
+    <linearGradient id="wallMetalGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7c8b90"/>
+      <stop offset="50%" stop-color="#6d7b80"/>
+      <stop offset="100%" stop-color="#586469"/>
+    </linearGradient>
+    <linearGradient id="doorPlateH" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#859398"/>
+      <stop offset="50%" stop-color="#6d7b80"/>
+      <stop offset="100%" stop-color="#4e585c"/>
+    </linearGradient>
+    <linearGradient id="doorPlateV" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#859398"/>
+      <stop offset="50%" stop-color="#6d7b80"/>
+      <stop offset="100%" stop-color="#4e585c"/>
+    </linearGradient>
+    <linearGradient id="crateWood" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#96744c"/>
+      <stop offset="100%" stop-color="#735737"/>
+    </linearGradient>
+    <linearGradient id="sandbagGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ab9471"/>
+      <stop offset="100%" stop-color="#7d694c"/>
+    </linearGradient>
+    <linearGradient id="lockerBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#768489"/>
+      <stop offset="100%" stop-color="#545f63"/>
+    </linearGradient>
+    <!-- Directional wall drop shadows -->
+    <linearGradient id="shadowSouthGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0e1012" stop-opacity="0.44"/>
+      <stop offset="45%" stop-color="#0e1012" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0e1012" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="shadowEastGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0e1012" stop-opacity="0.44"/>
+      <stop offset="45%" stop-color="#0e1012" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0e1012" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="shadowSEGrad" cx="0" cy="0" r="1">
+      <stop offset="0%" stop-color="#0e1012" stop-opacity="0.44"/>
+      <stop offset="45%" stop-color="#0e1012" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0e1012" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Glow gradients for markers -->
+    <radialGradient id="relayGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#5ce1e6" stop-opacity="0.65"/>
+      <stop offset="55%" stop-color="#4aa3ff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#4aa3ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cacheGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#f2c14e" stop-opacity="0.5"/>
+      <stop offset="65%" stop-color="#f0a030" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#f0a030" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="extractGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#5fd36a" stop-opacity="0.55"/>
+      <stop offset="65%" stop-color="#5fd36a" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#5fd36a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="oilSheen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3e596e" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#5d4869" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#395c4e" stop-opacity="0.4"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ==================== ROW 0: GROUND TILES (low contrast) ==================== -->
+
+  <!-- (0,0) concrete_01: subtle dusty slab #6b6a63 with faint seam -->
+  <g transform="translate(0, 0)">
+    <rect x="0" y="0" width="64" height="64" fill="#6b6a63"/>
+    <ellipse cx="20" cy="22" rx="14" ry="9" fill="#66655e" fill-opacity="0.35"/>
+    <ellipse cx="48" cy="48" rx="12" ry="10" fill="#706f68" fill-opacity="0.28"/>
+    <path d="M 0 32 L 64 32 M 32 0 L 32 64" stroke="#5d5c55" stroke-width="1" stroke-opacity="0.32" fill="none"/>
+    <path d="M 0 33 L 64 33 M 33 0 L 33 64" stroke="#75746d" stroke-width="1" stroke-opacity="0.18" fill="none"/>
+  </g>
+
+  <!-- (1,0) concrete_02: concrete #67665f with subtle hairline crack -->
+  <g transform="translate(64, 0)">
+    <rect x="0" y="0" width="64" height="64" fill="#67665f"/>
+    <circle cx="44" cy="18" r="11" fill="#62615a" fill-opacity="0.35"/>
+    <circle cx="16" cy="46" r="9" fill="#6d6c65" fill-opacity="0.25"/>
+    <path d="M 11 8 L 21 19 L 18 28 L 29 37 L 35 49 L 44 55" stroke="#53524c" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.42" fill="none"/>
+    <path d="M 21 19 L 30 16 M 29 37 L 23 44" stroke="#53524c" stroke-width="0.9" stroke-linecap="round" stroke-opacity="0.35" fill="none"/>
+    <path d="M 12 9 L 22 20 L 19 29" stroke="#74736b" stroke-width="0.8" stroke-opacity="0.22" fill="none"/>
+  </g>
+
+  <!-- (2,0) concrete_03: concrete #63625b with tiny aggregate specks -->
+  <g transform="translate(128, 0)">
+    <rect x="0" y="0" width="64" height="64" fill="#63625b"/>
+    <ellipse cx="32" cy="30" rx="18" ry="13" fill="#5e5d56" fill-opacity="0.3"/>
+    <circle cx="10" cy="14" r="1.2" fill="#52514b" fill-opacity="0.45"/>
+    <circle cx="24" cy="9" r="0.9" fill="#706f68" fill-opacity="0.4"/>
+    <circle cx="49" cy="12" r="1.3" fill="#52514b" fill-opacity="0.42"/>
+    <circle cx="17" cy="31" r="1.1" fill="#52514b" fill-opacity="0.38"/>
+    <circle cx="38" cy="27" r="1" fill="#706f68" fill-opacity="0.38"/>
+    <circle cx="55" cy="34" r="1.2" fill="#52514b" fill-opacity="0.42"/>
+    <circle cx="13" cy="51" r="1.3" fill="#706f68" fill-opacity="0.35"/>
+    <circle cx="31" cy="46" r="1" fill="#52514b" fill-opacity="0.45"/>
+    <circle cx="46" cy="53" r="1.2" fill="#52514b" fill-opacity="0.4"/>
+    <circle cx="56" cy="58" r="0.9" fill="#706f68" fill-opacity="0.35"/>
+  </g>
+
+  <!-- (3,0) dirt_01: compacted wasteland dirt #6e5a43 with soft pebbles -->
+  <g transform="translate(192, 0)">
+    <rect x="0" y="0" width="64" height="64" fill="#6e5a43"/>
+    <ellipse cx="18" cy="20" rx="13" ry="8" fill="#65523d" fill-opacity="0.4"/>
+    <ellipse cx="47" cy="43" rx="14" ry="10" fill="#756149" fill-opacity="0.32"/>
+    <ellipse cx="14" cy="45" rx="2.5" ry="1.8" fill="#5d4c38" fill-opacity="0.45"/>
+    <ellipse cx="36" cy="15" rx="2.2" ry="1.6" fill="#7c684f" fill-opacity="0.42"/>
+    <ellipse cx="51" cy="24" rx="1.8" ry="1.3" fill="#5d4c38" fill-opacity="0.4"/>
+    <ellipse cx="28" cy="37" rx="2" ry="1.4" fill="#5d4c38" fill-opacity="0.38"/>
+    <ellipse cx="44" cy="54" rx="2.4" ry="1.5" fill="#7c684f" fill-opacity="0.36"/>
+    <circle cx="9" cy="12" r="1" fill="#5d4c38" fill-opacity="0.4"/>
+    <circle cx="55" cy="48" r="1.1" fill="#5d4c38" fill-opacity="0.4"/>
+  </g>
+
+  <!-- (4,0) dirt_02: dirt #68553f with subtle tire/grit texture -->
+  <g transform="translate(256, 0)">
+    <rect x="0" y="0" width="64" height="64" fill="#68553f"/>
+    <path d="M 14 0 L 14 64 M 22 0 L 22 64" stroke="#5c4a36" stroke-width="4" stroke-opacity="0.32" fill="none"/>
+    <path d="M 42 0 L 42 64 M 50 0 L 50 64" stroke="#5c4a36" stroke-width="4" stroke-opacity="0.28" fill="none"/>
+    <path d="M 12 4 L 16 4 M 12 14 L 16 14 M 12 24 L 16 24 M 12 34 L 16 34 M 12 44 L 16 44 M 12 54 L 16 54" stroke="#735f47" stroke-width="1.5" stroke-opacity="0.3" fill="none"/>
+    <circle cx="32" cy="19" r="1.2" fill="#5a4935" fill-opacity="0.45"/>
+    <circle cx="6" cy="39" r="1" fill="#746049" fill-opacity="0.4"/>
+    <circle cx="35" cy="51" r="1.3" fill="#5a4935" fill-opacity="0.42"/>
+    <circle cx="58" cy="28" r="1.1" fill="#746049" fill-opacity="0.38"/>
+  </g>
+
+  <!-- (5,0) asphalt_01: dark road asphalt #3d3f42 -->
+  <g transform="translate(320, 0)">
+    <rect x="0" y="0" width="64" height="64" fill="#3d3f42"/>
+    <ellipse cx="22" cy="18" rx="14" ry="10" fill="#37393c" fill-opacity="0.45"/>
+    <ellipse cx="46" cy="46" rx="13" ry="9" fill="#434549" fill-opacity="0.35"/>
+    <circle cx="11" cy="42" r="1" fill="#494b4f" fill-opacity="0.35"/>
+    <circle cx="37" cy="14" r="1" fill="#333538" fill-opacity="0.45"/>
+    <circle cx="53" cy="27" r="1.1" fill="#494b4f" fill-opacity="0.3"/>
+    <circle cx="26" cy="54" r="1" fill="#333538" fill-opacity="0.45"/>
+  </g>
+
+  <!-- (6,0) asphalt_02: asphalt #3a3c3f with faint weathered road dash -->
+  <g transform="translate(384, 0)">
+    <rect x="0" y="0" width="64" height="64" fill="#3a3c3f"/>
+    <ellipse cx="18" cy="48" rx="14" ry="9" fill="#343639" fill-opacity="0.4"/>
+    <rect x="14" y="29" width="36" height="6" rx="1" fill="#827b65" fill-opacity="0.42"/>
+    <path d="M 19 29 L 23 35 M 37 29 L 33 35 M 44 29 L 47 33" stroke="#3a3c3f" stroke-width="2" stroke-opacity="0.6" fill="none"/>
+    <circle cx="48" cy="13" r="1" fill="#45474b" fill-opacity="0.35"/>
+    <circle cx="12" cy="15" r="1.1" fill="#313336" fill-opacity="0.45"/>
+  </g>
+
+  <!-- (7,0) metal_grate: industrial steel floor #525c60 with subtle grid perforations -->
+  <g transform="translate(448, 0)">
+    <rect x="0" y="0" width="64" height="64" fill="#525c60"/>
+    <rect x="1" y="1" width="62" height="62" fill="none" stroke="#5f6a6f" stroke-width="1" stroke-opacity="0.45"/>
+    <g fill="#394144" fill-opacity="0.65">
+      <rect x="6" y="6" width="8" height="8" rx="1.5"/>
+      <rect x="20" y="6" width="8" height="8" rx="1.5"/>
+      <rect x="36" y="6" width="8" height="8" rx="1.5"/>
+      <rect x="50" y="6" width="8" height="8" rx="1.5"/>
+      <rect x="6" y="20" width="8" height="8" rx="1.5"/>
+      <rect x="20" y="20" width="8" height="8" rx="1.5"/>
+      <rect x="36" y="20" width="8" height="8" rx="1.5"/>
+      <rect x="50" y="20" width="8" height="8" rx="1.5"/>
+      <rect x="6" y="36" width="8" height="8" rx="1.5"/>
+      <rect x="20" y="36" width="8" height="8" rx="1.5"/>
+      <rect x="36" y="36" width="8" height="8" rx="1.5"/>
+      <rect x="50" y="36" width="8" height="8" rx="1.5"/>
+      <rect x="6" y="50" width="8" height="8" rx="1.5"/>
+      <rect x="20" y="50" width="8" height="8" rx="1.5"/>
+      <rect x="36" y="50" width="8" height="8" rx="1.5"/>
+      <rect x="50" y="50" width="8" height="8" rx="1.5"/>
+    </g>
+    <path d="M 0 32 L 64 32 M 32 0 L 32 64" stroke="#454e52" stroke-width="1.5" stroke-opacity="0.5" fill="none"/>
+  </g>
+
+  <!-- ==================== ROW 1: WALLS, DOORS, LOW COVER ==================== -->
+
+  <!-- (0,1) wall_concrete: bold thick concrete wall top #9a978c with bevel edge #6f6c63 & rebar/seam -->
+  <g transform="translate(0, 64)">
+    <rect x="0" y="0" width="64" height="64" fill="#6f6c63"/>
+    <!-- Top-left crisp highlight bevel -->
+    <polygon points="0,0 64,0 56,8 8,8 8,56 0,64" fill="#b4b1a6"/>
+    <!-- Bottom-right deep bevel -->
+    <polygon points="64,0 64,64 0,64 8,56 56,56 56,8" fill="#5b5951"/>
+    <!-- Main elevated wall cap -->
+    <rect x="7" y="7" width="50" height="50" fill="url(#wallConcreteTop)" stroke="#1b1c1e" stroke-opacity="0.55" stroke-width="1.5"/>
+    <!-- Structural concrete seam & tie-rod pockets -->
+    <path d="M 7 32 L 57 32" stroke="#6f6c63" stroke-width="2" fill="none"/>
+    <path d="M 7 33.5 L 57 33.5" stroke="#b0ada2" stroke-width="1" stroke-opacity="0.5" fill="none"/>
+    <circle cx="15" cy="15" r="2.2" fill="#6f6c63"/>
+    <circle cx="49" cy="15" r="2.2" fill="#6f6c63"/>
+    <circle cx="15" cy="49" r="2.2" fill="#6f6c63"/>
+    <circle cx="49" cy="49" r="2.2" fill="#6f6c63"/>
+    <!-- Subtle exposed rebar notch -->
+    <path d="M 41 12 L 45 12 M 41 16 L 45 16" stroke="#8a4b2a" stroke-width="1.4" stroke-linecap="round" fill="none"/>
+    <rect x="0.75" y="0.75" width="62.5" height="62.5" fill="none" stroke="#1b1c1e" stroke-opacity="0.7" stroke-width="1.5"/>
+  </g>
+
+  <!-- (1,1) wall_metal: ribbed corrugated steel wall #6d7b80 with rivets & rust trim #8a4b2a -->
+  <g transform="translate(64, 64)">
+    <rect x="0" y="0" width="64" height="64" fill="#4f5a5e"/>
+    <!-- Top-left bevel -->
+    <polygon points="0,0 64,0 57,7 7,7 7,57 0,64" fill="#8b9a9f"/>
+    <rect x="6" y="6" width="52" height="52" fill="url(#wallMetalGrad)" stroke="#1b1c1e" stroke-opacity="0.6" stroke-width="1.5"/>
+    <!-- Corrugated steel ribs -->
+    <g>
+      <rect x="12" y="10" width="4" height="44" fill="#556166"/>
+      <rect x="16" y="10" width="3" height="44" fill="#87969b"/>
+      <rect x="24" y="10" width="4" height="44" fill="#556166"/>
+      <rect x="28" y="10" width="3" height="44" fill="#87969b"/>
+      <rect x="36" y="10" width="4" height="44" fill="#556166"/>
+      <rect x="40" y="10" width="3" height="44" fill="#87969b"/>
+      <rect x="48" y="10" width="4" height="44" fill="#556166"/>
+      <rect x="52" y="10" width="3" height="44" fill="#87969b"/>
+    </g>
+    <!-- Rust trim & welded plate strips -->
+    <rect x="6" y="6" width="52" height="5" fill="#8a4b2a" fill-opacity="0.85"/>
+    <rect x="6" y="53" width="52" height="5" fill="#a0522d" fill-opacity="0.78"/>
+    <path d="M 10 8.5 L 10 8.5 M 22 8.5 L 22 8.5 M 32 8.5 L 32 8.5 M 42 8.5 L 42 8.5 M 54 8.5 L 54 8.5" stroke="#1b1c1e" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+    <path d="M 10 55.5 L 10 55.5 M 22 55.5 L 22 55.5 M 32 55.5 L 32 55.5 M 42 55.5 L 42 55.5 M 54 55.5 L 54 55.5" stroke="#1b1c1e" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+    <rect x="0.75" y="0.75" width="62.5" height="62.5" fill="none" stroke="#1b1c1e" stroke-opacity="0.7" stroke-width="1.5"/>
+  </g>
+
+  <!-- (2,1) door_closed_h: horizontal armored sliding blast door across center (vertical thickness 20px) -->
+  <g transform="translate(128, 64)">
+    <!-- Shadow offset +y -->
+    <rect x="1" y="25" width="62" height="21" rx="2" fill="#0e1012" fill-opacity="0.35"/>
+    <!-- Left/right bulkhead track guides -->
+    <rect x="0.75" y="19" width="6.25" height="26" fill="#495154" stroke="#1b1c1e" stroke-opacity="0.7" stroke-width="1.5"/>
+    <rect x="57" y="19" width="6.25" height="26" fill="#495154" stroke="#1b1c1e" stroke-opacity="0.7" stroke-width="1.5"/>
+    <!-- 20px thick blast door slab -->
+    <rect x="4" y="22" width="56" height="20" rx="1" fill="url(#doorPlateH)" stroke="#1b1c1e" stroke-opacity="0.7" stroke-width="2"/>
+    <!-- Top highlight -->
+    <path d="M 6 24 L 58 24" stroke="#9aa7ac" stroke-width="1.5" stroke-opacity="0.7" fill="none"/>
+    <!-- Amber hazard markings -->
+    <polygon points="10,27 16,27 13,37 7,37" fill="#f0a030"/>
+    <polygon points="20,27 26,27 23,37 17,37" fill="#f0a030"/>
+    <polygon points="38,27 44,27 41,37 35,37" fill="#f0a030"/>
+    <polygon points="48,27 54,27 51,37 45,37" fill="#f0a030"/>
+    <!-- Central lock seam -->
+    <rect x="30" y="22" width="4" height="20" fill="#3a4144"/>
+    <path d="M 32 23 L 32 41" stroke="#1b1c1e" stroke-width="1.5" fill="none"/>
+    <circle cx="32" cy="32" r="2.5" fill="#f2c14e" stroke="#1b1c1e" stroke-opacity="0.7" stroke-width="1"/>
+  </g>
+
+  <!-- (3,1) door_open_h: retracted door frame stubs on left/right edges (center wide open) -->
+  <g transform="translate(192, 64)">
+    <!-- Floor threshold rail -->
+    <rect x="6" y="29" width="52" height="6" fill="#363c3f" fill-opacity="0.65"/>
+    <path d="M 8 32 L 56 32" stroke="#1b1c1e" stroke-opacity="0.55" stroke-width="1.5" fill="none"/>
+    <!-- Left frame stub + retracted door lip -->
+    <rect x="1" y="20" width="11" height="26" rx="1" fill="#0e1012" fill-opacity="0.28"/>
+    <rect x="0.75" y="19" width="8.25" height="26" fill="#525c60" stroke="#1b1c1e" stroke-opacity="0.7" stroke-width="1.5"/>
+    <rect x="6" y="22" width="6" height="20" fill="#6d7b80" stroke="#1b1c1e" stroke-opacity="0.7" stroke-width="1.5"/>
+    <rect x="7" y="26" width="3" height="12" fill="#f0a030"/>
+    <!-- Right frame stub + retracted door lip -->
+    <rect x="54" y="20" width="9" height="26" rx="1" fill="#0e1012" fill-opacity="0.28"/>
+    <rect x="55" y="19" width="8.25" height="26" fill="#525c60" stroke="#1b1c1e" stroke-opacity="0.7" stroke-width="1.5"/>
+    <rect x="52" y="22" width="6" height="20" fill="#6d7b80" stroke="#1b1c1e" stroke-opacity="0.7" stroke-width="1.5"/>
+    <rect x="54" y="26" width="3" height="12" fill="#f0a030"/>
+  </g>
+
+  <!-- (4,1) door_closed_v: vertical armored sliding blast door across center -->
+  <g transform="translate(256, 64)">
+    <rect x="25" y="1" width="21" height="62" rx="2" fill="#0e1012" fill-opacity="0.35"/>
+    <!-- Top/bottom bulkhead track guides -->
+    <rect x="19" y="0.75" width="26" height="6.25" fill="#495154" stroke="#1b1c1e" stroke-opacity="0.7" stroke-width="1.5"/>
+    <rect x="19" y="57" width="26" height="6.25" fill="#495154" stroke="#1b1c1e" stroke-opacity="0.7" stroke-width="1.5"/>
+    <!-- 20px thick blast door slab -->
+    <rect x="22" y="4" width="20" height="56" rx="1" fill="url(#doorPlateV)" stroke="#1b1c1e" stroke-opacity="0.7" stroke-width="2"/>
+    <path d="M 24 6 L 24 58" stroke="#9aa7ac" stroke-width="1.5" stroke-opacity="0.7" fill="none"/>
+    <!-- Amber hazard markings -->
+    <polygon points="27,10 37,7 37,13 27,16" fill="#f0a030"/>
+    <polygon points="27,20 37,17 37,23 27,26" fill="#f0a030"/>
+    <polygon points="27,40 37,37 37,43 27,46" fill="#f0a030"/>
+    <polygon points="27,50 37,47 37,53 27,56" fill="#f0a030"/>
+    <!-- Central lock seam -->
+    <rect x="22" y="30" width="20" height="4" fill="#3a4144"/>
+    <path d="M 23 32 L 41 32" stroke="#1b1c1e" stroke-width="1.5" fill="none"/>
+    <circle cx="32" cy="32" r="2.5" fill="#f2c14e" stroke="#1b1c1e" stroke-opacity="0.7" stroke-width="1"/>
+  </g>
+
+  <!-- (5,1) door_open_v: retracted door frame stubs on top/bottom edges -->
+  <g transform="translate(320, 64)">
+    <rect x="29" y="6" width="6" height="52" fill="#363c3f" fill-opacity="0.65"/>
+    <path d="M 32 8 L 32 56" stroke="#1b1c1e" stroke-opacity="0.55" stroke-width="1.5" fill="none"/>
+    <!-- Top stub -->
+    <rect x="20" y="1" width="26" height="11" rx="1" fill="#0e1012" fill-opacity="0.28"/>
+    <rect x="19" y="0.75" width="26" height="8.25" fill="#525c60" stroke="#1b1c1e" stroke-opacity="0.7" stroke-width="1.5"/>
+    <rect x="22" y="6" width="20" height="6" fill="#6d7b80" stroke="#1b1c1e" stroke-opacity="0.7" stroke-width="1.5"/>
+    <rect x="26" y="7" width="12" height="3" fill="#f0a030"/>
+    <!-- Bottom stub -->
+    <rect x="20" y="54" width="26" height="9" rx="1" fill="#0e1012" fill-opacity="0.28"/>
+    <rect x="19" y="55" width="26" height="8.25" fill="#525c60" stroke="#1b1c1e" stroke-opacity="0.7" stroke-width="1.5"/>
+    <rect x="22" y="52" width="20" height="6" fill="#6d7b80" stroke="#1b1c1e" stroke-opacity="0.7" stroke-width="1.5"/>
+    <rect x="26" y="54" width="12" height="3" fill="#f0a030"/>
+  </g>
+
+  <!-- (6,1) crate_low: 56x56 wooden/metal reinforced supply crate (clearly lower/smaller than full wall) -->
+  <g transform="translate(384, 64)">
+    <!-- Soft shadow offset +3,+3 inside cell -->
+    <rect x="6" y="6" width="55" height="55" rx="3" fill="#0e1012" fill-opacity="0.35"/>
+    <!-- 54x54 body with 2px outline = ~56x56 outer silhouette inside [2..62] -->
+    <rect x="4" y="4" width="54" height="54" rx="2" fill="url(#crateWood)" stroke="#1b1c1e" stroke-opacity="0.7" stroke-width="2"/>
+    <!-- Wood plank seams -->
+    <path d="M 10 15 L 52 15 M 10 26 L 52 26 M 10 37 L 52 37 M 10 48 L 52 48" stroke="#5b4328" stroke-width="1.4" fill="none"/>
+    <!-- Diagonal timber brace -->
+    <polygon points="10,47 47,10 52,15 15,52" fill="#826340" stroke="#5b4328" stroke-width="1.2"/>
+    <!-- Reinforced metal frame & corner brackets -->
+    <rect x="5" y="5" width="52" height="52" fill="none" stroke="#6d7b80" stroke-width="5"/>
+    <path d="M 6 6 L 56 6 M 6 6 L 6 56" stroke="#8b999e" stroke-width="1.5" stroke-opacity="0.75" fill="none"/>
+    <path d="M 56 6 L 56 56 L 6 56" stroke="#4d575b" stroke-width="1.5" fill="none"/>
+    <!-- Corner rivets & amber stencil mark -->
+    <circle cx="8" cy="8" r="1.4" fill="#1b1c1e"/>
+    <circle cx="54" cy="8" r="1.4" fill="#1b1c1e"/>
+    <circle cx="8" cy="54" r="1.4" fill="#1b1c1e"/>
+    <circle cx="54" cy="54" r="1.4" fill="#1b1c1e"/>
+    <rect x="26" y="28" width="10" height="6" rx="1" fill="#f0a030" fill-opacity="0.8"/>
+  </g>
+
+  <!-- (7,1) sandbag_low: curved/stacked tan-brown sandbag barrier -->
+  <g transform="translate(448, 64)">
+    <!-- Cast shadow -->
+    <path d="M 7 32 C 14 23, 50 23, 59 32 L 59 49 C 50 56, 14 56, 7 49 Z" fill="#0e1012" fill-opacity="0.35"/>
+    <!-- Bottom row sandbags -->
+    <ellipse cx="17" cy="39" rx="12" ry="9" transform="rotate(-14 17 39)" fill="url(#sandbagGrad)" stroke="#1b1c1e" stroke-opacity="0.7" stroke-width="2"/>
+    <ellipse cx="32" cy="36" rx="13" ry="9" fill="url(#sandbagGrad)" stroke="#1b1c1e" stroke-opacity="0.7" stroke-width="2"/>
+    <ellipse cx="47" cy="39" rx="12" ry="9" transform="rotate(14 47 39)" fill="url(#sandbagGrad)" stroke="#1b1c1e" stroke-opacity="0.7" stroke-width="2"/>
+    <!-- Top stacked sandbags -->
+    <ellipse cx="23" cy="27" rx="12" ry="8" transform="rotate(-9 23 27)" fill="#a8906d" stroke="#1b1c1e" stroke-opacity="0.7" stroke-width="2"/>
+    <ellipse cx="41" cy="27" rx="12" ry="8" transform="rotate(9 41 27)" fill="#a08865" stroke="#1b1c1e" stroke-opacity="0.7" stroke-width="2"/>
+    <!-- Top-left highlights & stitched seams -->
+    <path d="M 16 24 C 21 22, 26 22, 29 24 M 35 24 C 39 22, 44 22, 47 24" stroke="#c2aa86" stroke-width="1.5" stroke-linecap="round" stroke-opacity="0.7" fill="none"/>
+    <path d="M 12 28 L 16 30 M 30 26 L 34 28 M 48 28 L 52 30" stroke="#5d4c36" stroke-width="1.2" stroke-linecap="round" fill="none"/>
+  </g>
+
+  <!-- ==================== ROW 2: CONTAINERS, BUSHES, SHADOWS, OIL ==================== -->
+
+  <!-- (0,2) container_closed: heavy industrial loot locker/chest with #f2c14e latch/stripe -->
+  <g transform="translate(0, 128)">
+    <rect x="9" y="14" width="50" height="42" rx="3" fill="#0e1012" fill-opacity="0.38"/>
+    <rect x="6" y="11" width="50" height="42" rx="3" fill="url(#lockerBody)" stroke="#1b1c1e" stroke-opacity="0.7" stroke-width="2"/>
+    <!-- Top-left highlight rim -->
+    <path d="M 8 13 L 54 13 M 8 13 L 8 51" stroke="#96a5aa" stroke-width="1.5" stroke-opacity="0.65" fill="none"/>
+    <!-- Rust wear corner -->
+    <polygon points="6,41 16,53 6,53" fill="#8a4b2a" fill-opacity="0.65"/>
+    <!-- Armored lid ribs -->
+    <rect x="13" y="15" width="5" height="34" rx="1" fill="#4f5a5e" stroke="#394245" stroke-width="1"/>
+    <rect x="44" y="15" width="5" height="34" rx="1" fill="#4f5a5e" stroke="#394245" stroke-width="1"/>
+    <!-- Gold loot stripe & latch -->
+    <rect x="21" y="12" width="20" height="40" fill="#f2c14e" fill-opacity="0.16"/>
+    <rect x="23" y="29" width="16" height="6" rx="1" fill="#f2c14e" stroke="#1b1c1e" stroke-opacity="0.7" stroke-width="1.2"/>
+    <rect x="27" y="45" width="8" height="8" rx="1" fill="#f2c14e" stroke="#1b1c1e" stroke-opacity="0.7" stroke-width="1.4"/>
+    <circle cx="31" cy="49" r="1.4" fill="#1b1c1e"/>
+  </g>
+
+  <!-- (1,2) container_open: opened dark empty locker interior with lid folded back -->
+  <g transform="translate(64, 128)">
+    <rect x="9" y="19" width="50" height="37" rx="3" fill="#0e1012" fill-opacity="0.38"/>
+    <!-- Folded-back lid at top -->
+    <rect x="8" y="4" width="46" height="16" rx="2" fill="#525c60" stroke="#1b1c1e" stroke-opacity="0.7" stroke-width="2"/>
+    <rect x="27" y="4" width="8" height="5" fill="#f2c14e" stroke="#1b1c1e" stroke-opacity="0.7" stroke-width="1"/>
+    <!-- Open locker shell -->
+    <rect x="6" y="17" width="50" height="36" rx="2" fill="#637075" stroke="#1b1c1e" stroke-opacity="0.7" stroke-width="2"/>
+    <!-- Empty dark interior -->
+    <rect x="11" y="21" width="40" height="27" rx="1" fill="#212527" stroke="#1b1c1e" stroke-opacity="0.8" stroke-width="1.5"/>
+    <!-- Interior floor ribs -->
+    <path d="M 15 26 L 47 26 M 15 34 L 47 34 M 15 42 L 47 42" stroke="#31373a" stroke-width="2" fill="none"/>
+    <!-- Hinges -->
+    <rect x="14" y="15" width="7" height="4" fill="#8a4b2a" stroke="#1b1c1e" stroke-width="1"/>
+    <rect x="41" y="15" width="7" height="4" fill="#8a4b2a" stroke="#1b1c1e" stroke-width="1"/>
+  </g>
+
+  <!-- (2,2) bush_01: dry wasteland scrub foliage cluster -->
+  <g transform="translate(128, 128)">
+    <!-- Soft shadow -->
+    <ellipse cx="34" cy="35" rx="22" ry="20" fill="#0e1012" fill-opacity="0.34"/>
+    <!-- Outer scrub lobes -->
+    <path d="M 18 14 C 24 8, 36 8, 42 15 C 51 14, 57 22, 54 31 C 59 38, 53 50, 44 50 C 40 57, 25 58, 20 50 C 11 50, 6 40, 10 32 C 6 22, 11 14, 18 14 Z" fill="#3e4d2e" stroke="#1b1c1e" stroke-opacity="0.7" stroke-width="2"/>
+    <!-- Mid foliage clusters -->
+    <circle cx="24" cy="24" r="10" fill="#4d5e3a"/>
+    <circle cx="40" cy="25" r="9" fill="#4d5e3a"/>
+    <circle cx="33" cy="39" r="11" fill="#485936"/>
+    <circle cx="20" cy="37" r="8" fill="#485936"/>
+    <!-- Sunlit dry leaf highlights (top-left) -->
+    <ellipse cx="22" cy="20" rx="5" ry="3.5" transform="rotate(-25 22 20)" fill="#62754c"/>
+    <ellipse cx="38" cy="21" rx="4.5" ry="3" transform="rotate(15 38 21)" fill="#5c6e46"/>
+    <ellipse cx="28" cy="33" rx="4" ry="2.5" transform="rotate(-10 28 33)" fill="#5c6e46"/>
+    <path d="M 28 30 L 36 38 M 26 33 L 18 40" stroke="#5b4d38" stroke-width="1.3" stroke-linecap="round" stroke-opacity="0.65" fill="none"/>
+  </g>
+
+  <!-- (3,2) bush_02: second bush variant -->
+  <g transform="translate(192, 128)">
+    <ellipse cx="35" cy="36" rx="21" ry="18" fill="#0e1012" fill-opacity="0.34"/>
+    <path d="M 24 10 C 33 7, 45 12, 47 21 C 55 23, 58 34, 52 41 C 53 50, 42 56, 33 52 C 25 57, 13 52, 13 42 C 6 36, 9 23, 17 20 C 17 13, 20 11, 24 10 Z" fill="#39472b" stroke="#1b1c1e" stroke-opacity="0.7" stroke-width="2"/>
+    <circle cx="31" cy="21" r="9.5" fill="#4b5c39"/>
+    <circle cx="42" cy="34" r="9.5" fill="#455534"/>
+    <circle cx="22" cy="34" r="9" fill="#4f603c"/>
+    <circle cx="32" cy="43" r="8" fill="#425131"/>
+    <!-- Dry sage tips -->
+    <ellipse cx="28" cy="18" rx="4.5" ry="3" transform="rotate(-15 28 18)" fill="#68784e"/>
+    <ellipse cx="19" cy="30" rx="4" ry="2.8" transform="rotate(-30 19 30)" fill="#64744b"/>
+    <ellipse cx="40" cy="30" rx="3.5" ry="2.5" fill="#5e6e47"/>
+  </g>
+
+  <!-- (4,2) shadow_s: soft semi-transparent dark shadow along top edge (cast south from wall above) -->
+  <g transform="translate(256, 128)">
+    <rect x="0" y="0" width="64" height="28" fill="url(#shadowSouthGrad)"/>
+  </g>
+
+  <!-- (5,2) shadow_e: soft semi-transparent dark shadow along left edge (cast east from wall on left) -->
+  <g transform="translate(320, 128)">
+    <rect x="0" y="0" width="28" height="64" fill="url(#shadowEastGrad)"/>
+  </g>
+
+  <!-- (6,2) shadow_se: corner shadow (cast south-east from corner wall at top-left) -->
+  <g transform="translate(384, 128)">
+    <path d="M 0 0 L 28 0 A 28 28 0 0 1 0 28 Z" fill="url(#shadowSEGrad)"/>
+  </g>
+
+  <!-- (7,2) decal_oil: dark iridescent oil puddle on transparent background -->
+  <g transform="translate(448, 128)">
+    <path d="M 16 18 C 25 11, 42 13, 47 22 C 55 28, 52 44, 41 48 C 33 53, 18 52, 13 43 C 6 35, 9 23, 16 18 Z" fill="#16181b" fill-opacity="0.86"/>
+    <ellipse cx="49" cy="18" rx="4" ry="3" fill="#16181b" fill-opacity="0.8"/>
+    <ellipse cx="12" cy="49" rx="3" ry="2" fill="#16181b" fill-opacity="0.75"/>
+    <!-- Iridescent oil swirl -->
+    <path d="M 18 24 C 27 17, 40 20, 43 29 C 45 36, 36 44, 24 42 C 16 40, 13 30, 18 24 Z" fill="url(#oilSheen)"/>
+    <path d="M 19 22 C 25 18, 33 18, 38 22" stroke="#8aa8bf" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.45" fill="none"/>
+  </g>
+
+  <!-- ==================== ROW 3: DECALS & MARKERS ==================== -->
+
+  <!-- (0,3) decal_debris: scattered rubble/shell casings on transparent background -->
+  <g transform="translate(0, 192)">
+    <!-- Concrete rubble chunks -->
+    <polygon points="12,18 20,14 23,21 15,24" fill="#7c7a72" stroke="#1b1c1e" stroke-opacity="0.55" stroke-width="1.2"/>
+    <polygon points="36,40 46,38 49,45 40,48" fill="#6b6961" stroke="#1b1c1e" stroke-opacity="0.55" stroke-width="1.2"/>
+    <polygon points="19,44 26,42 28,48 21,50" fill="#5b5952" stroke="#1b1c1e" stroke-opacity="0.5" stroke-width="1"/>
+    <polygon points="44,16 51,14 53,20 46,21" fill="#828077" stroke="#1b1c1e" stroke-opacity="0.5" stroke-width="1"/>
+    <!-- Spent brass shell casings -->
+    <rect x="28" y="24" width="6" height="2.4" rx="0.6" transform="rotate(28 31 25)" fill="#d6a944" stroke="#1b1c1e" stroke-opacity="0.6" stroke-width="0.8"/>
+    <rect x="33" y="30" width="6" height="2.4" rx="0.6" transform="rotate(-18 36 31)" fill="#c49736" stroke="#1b1c1e" stroke-opacity="0.6" stroke-width="0.8"/>
+    <rect x="14" y="33" width="5.5" height="2.2" rx="0.6" transform="rotate(64 17 34)" fill="#d6a944" stroke="#1b1c1e" stroke-opacity="0.6" stroke-width="0.8"/>
+    <circle cx="39" cy="24" r="1.4" fill="#54524b" fill-opacity="0.7"/>
+    <circle cx="29" cy="49" r="1.2" fill="#78766e" fill-opacity="0.65"/>
+  </g>
+
+  <!-- (1,3) decal_hazard_01: faded yellow/black diagonal hazard stripe strip -->
+  <g transform="translate(64, 192)">
+    <rect x="3" y="23" width="58" height="18" rx="1" fill="#232528" fill-opacity="0.68"/>
+    <polygon points="6,23 15,23 7,41 3,41 3,30" fill="#e0a22e" fill-opacity="0.72"/>
+    <polygon points="22,23 31,23 23,41 14,41" fill="#e0a22e" fill-opacity="0.72"/>
+    <polygon points="38,23 47,23 39,41 30,41" fill="#e0a22e" fill-opacity="0.72"/>
+    <polygon points="54,23 61,23 61,28 55,41 46,41" fill="#e0a22e" fill-opacity="0.72"/>
+    <!-- Weathering scuffs -->
+    <ellipse cx="20" cy="31" rx="4" ry="2" fill="#5e5d56" fill-opacity="0.45"/>
+    <ellipse cx="45" cy="36" rx="5" ry="2.2" fill="#5e5d56" fill-opacity="0.4"/>
+  </g>
+
+  <!-- (2,3) decal_hazard_02: faded rusted metal grate patch -->
+  <g transform="translate(128, 192)">
+    <polygon points="10,12 52,10 55,49 12,53" fill="#5e6a6e" fill-opacity="0.78" stroke="#1b1c1e" stroke-opacity="0.55" stroke-width="1.5"/>
+    <!-- Rust patches -->
+    <ellipse cx="22" cy="21" rx="10" ry="7" fill="#8a4b2a" fill-opacity="0.68"/>
+    <ellipse cx="43" cy="41" rx="9" ry="6" fill="#a0522d" fill-opacity="0.6"/>
+    <!-- Grate slots -->
+    <g fill="#2b3033" fill-opacity="0.75">
+      <rect x="17" y="18" width="10" height="4" rx="1"/>
+      <rect x="34" y="17" width="10" height="4" rx="1"/>
+      <rect x="17" y="29" width="10" height="4" rx="1"/>
+      <rect x="34" y="28" width="10" height="4" rx="1"/>
+      <rect x="17" y="40" width="10" height="4" rx="1"/>
+      <rect x="34" y="39" width="10" height="4" rx="1"/>
+    </g>
+    <circle cx="13" cy="15" r="1.2" fill="#232628"/>
+    <circle cx="49" cy="13" r="1.2" fill="#232628"/>
+    <circle cx="15" cy="49" r="1.2" fill="#232628"/>
+    <circle cx="51" cy="46" r="1.2" fill="#232628"/>
+  </g>
+
+  <!-- (3,3) decal_crack: dark floor fracture decal -->
+  <g transform="translate(192, 192)">
+    <path d="M 32 31 L 14 14 L 8 15 M 32 31 L 46 13 L 54 11 M 32 31 L 52 38 L 57 47 M 32 31 L 24 51 L 16 55 M 32 31 L 11 36" stroke="#222326" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.72" fill="none"/>
+    <path d="M 22 22 L 26 11 M 41 21 L 47 26 M 43 35 L 40 48 M 28 41 L 34 52" stroke="#222326" stroke-width="1.3" stroke-linecap="round" stroke-opacity="0.6" fill="none"/>
+    <circle cx="32" cy="31" r="3" fill="#222326" fill-opacity="0.65"/>
+  </g>
+
+  <!-- (4,3) decal_tire: faded double tire track -->
+  <g transform="translate(256, 192)">
+    <path d="M 16 4 C 19 22, 22 42, 27 60" stroke="#262523" stroke-width="7" stroke-linecap="round" stroke-opacity="0.38" fill="none"/>
+    <path d="M 39 4 C 42 22, 45 42, 50 60" stroke="#262523" stroke-width="7" stroke-linecap="round" stroke-opacity="0.38" fill="none"/>
+    <!-- Tread blocks -->
+    <g stroke="#1b1c1e" stroke-width="2" stroke-opacity="0.32" fill="none">
+      <path d="M 13 10 L 20 9 M 14 18 L 21 17 M 16 26 L 23 25 M 18 34 L 25 33 M 20 42 L 27 41 M 22 50 L 29 49"/>
+      <path d="M 36 10 L 43 9 M 37 18 L 44 17 M 39 26 L 46 25 M 41 34 L 48 33 M 43 42 L 50 41 M 45 50 L 52 49"/>
+    </g>
+  </g>
+
+  <!-- (5,3) marker_relay: glowing cyan/amber radio relay pad with antenna dish top-down -->
+  <g transform="translate(320, 192)">
+    <circle cx="32" cy="32" r="27" fill="url(#relayGlow)"/>
+    <!-- Octagonal steel pad -->
+    <polygon points="21,8 43,8 56,21 56,43 43,56 21,56 8,43 8,21" fill="#464f54" stroke="#1b1c1e" stroke-opacity="0.7" stroke-width="2"/>
+    <circle cx="32" cy="32" r="19" fill="#353d40" stroke="#4aa3ff" stroke-width="1.8" stroke-opacity="0.8"/>
+    <!-- Amber beacon corner tabs -->
+    <rect x="29" y="10" width="6" height="3" fill="#f0a030"/>
+    <rect x="29" y="51" width="6" height="3" fill="#f0a030"/>
+    <rect x="10" y="29" width="3" height="6" fill="#f0a030"/>
+    <rect x="51" y="29" width="3" height="6" fill="#f0a030"/>
+    <!-- Top-down parabolic antenna dish -->
+    <ellipse cx="34" cy="30" rx="12" ry="10" transform="rotate(-25 34 30)" fill="#8a999e" stroke="#1b1c1e" stroke-opacity="0.7" stroke-width="1.8"/>
+    <ellipse cx="35" cy="29" rx="8" ry="6.5" transform="rotate(-25 35 29)" fill="#6d7b80"/>
+    <path d="M 34 30 L 41 24" stroke="#1b1c1e" stroke-width="2" stroke-linecap="round" fill="none"/>
+    <circle cx="41" cy="24" r="2.5" fill="#5ce1e6" stroke="#1b1c1e" stroke-width="1"/>
+  </g>
+
+  <!-- (6,3) marker_cache: marked supply drop zone pad with amber target cross -->
+  <g transform="translate(384, 192)">
+    <circle cx="32" cy="32" r="27" fill="url(#cacheGlow)"/>
+    <rect x="7" y="7" width="50" height="50" rx="4" fill="#43474a" stroke="#1b1c1e" stroke-opacity="0.7" stroke-width="2"/>
+    <rect x="11" y="11" width="42" height="42" rx="2" fill="#36393c" stroke="#f0a030" stroke-width="1.5" stroke-opacity="0.75"/>
+    <!-- Amber corner brackets -->
+    <path d="M 10 18 L 10 10 L 18 10 M 46 10 L 54 10 L 54 18 M 10 46 L 10 54 L 18 54 M 46 54 L 54 54 L 54 46" stroke="#f2c14e" stroke-width="2.5" stroke-linecap="square" fill="none"/>
+    <!-- Target cross -->
+    <circle cx="32" cy="32" r="13" fill="none" stroke="#f0a030" stroke-width="2.2"/>
+    <path d="M 32 14 L 32 25 M 32 39 L 32 50 M 14 32 L 25 32 M 39 32 L 50 32" stroke="#f0a030" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+    <circle cx="32" cy="32" r="4" fill="#f2c14e"/>
+  </g>
+
+  <!-- (7,3) marker_extraction: extraction helipad/beacon zone with green/amber chevrons -->
+  <g transform="translate(448, 192)">
+    <circle cx="32" cy="32" r="28" fill="url(#extractGlow)"/>
+    <polygon points="20,6 44,6 58,20 58,44 44,58 20,58 6,44 6,20" fill="#3d4346" stroke="#1b1c1e" stroke-opacity="0.7" stroke-width="2"/>
+    <circle cx="32" cy="32" r="21" fill="none" stroke="#5fd36a" stroke-width="2" stroke-opacity="0.85"/>
+    <!-- Inward extraction chevrons (green & amber) -->
+    <path d="M 26 13 L 32 19 L 38 13" stroke="#5fd36a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M 26 51 L 32 45 L 38 51" stroke="#5fd36a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M 13 26 L 19 32 L 13 38" stroke="#f0a030" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M 51 26 L 45 32 L 51 38" stroke="#f0a030" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <!-- Center extraction beacon -->
+    <polygon points="32,24 40,32 32,40 24,32" fill="#5fd36a" stroke="#1b1c1e" stroke-opacity="0.7" stroke-width="1.5"/>
+    <circle cx="32" cy="32" r="3" fill="#f2c14e"/>
+  </g>
+</svg>

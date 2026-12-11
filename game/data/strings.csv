@@ -1,0 +1,96 @@
+keys,en,id
+GAME_TITLE,ASHLINE,ASHLINE
+BTN_PLAY,PLAY,MAIN
+BTN_COLLECTION,COLLECTION & UPGRADES,KOLEKSI & UPGRADE
+BTN_SETTINGS,SETTINGS,PENGATURAN
+BTN_QUIT,QUIT,KELUAR
+BTN_BACK,BACK,KEMBALI
+BTN_START_MATCH,DEPLOY,TERJUN
+BTN_RESUME,RESUME,LANJUT
+BTN_RESTART,RESTART,ULANGI
+BTN_MAIN_MENU,MAIN MENU,MENU UTAMA
+BTN_UNLOCK,UNLOCK,BUKA
+BTN_UPGRADE,UPGRADE,UPGRADE
+BTN_EQUIP,EQUIP,PASANG
+BTN_EQUIPPED,EQUIPPED,TERPASANG
+BTN_MAXED,MAX LEVEL,LEVEL MAKS
+BTN_DOUBLE_COINS,2X COINS (AD),2X KOIN (IKLAN)
+BTN_CONTINUE,CONTINUE,LANJUTKAN
+MODE_BR_TITLE,BATTLE ROYALE,BATTLE ROYALE
+MODE_BR_DESC,16 survivors. Shrinking ash zone. Last one standing wins.,16 penyintas. Zona menyusut. Yang terakhir bertahan menang.
+MODE_SURVIVAL_TITLE,SURVIVAL,BERTAHAN HIDUP
+MODE_SURVIVAL_DESC,Hold out against 6 escalating hostile waves.,Bertahan melawan 6 gelombang musuh yang semakin kuat.
+MODE_MISSION_TITLE,MISSION,MISI
+MODE_MISSION_DESC,Activate relay, retrieve cache, and reach extraction.,Aktifkan relai, ambil peti suplai, dan capai titik ekstraksi.
+MISSION_RELAY_TITLE,RELAY BREACH,PEMBOBOLAN RELAI
+MISSION_RELAY_DESC,Power the yard relay, grab the supply cache, and extract.,Nyalakan relai halaman, ambil suplai, lalu ekstraksi.
+ROLE_SCOUT,Recon,Pengintai
+ROLE_ASSAULT,Generalist,Serbu
+ROLE_BULWARK,Tank,Pelindung
+ROLE_MARKSMAN,Precision,Penembak Jitu
+ROLE_GHOST,Stealth,Siluman
+AB_ECHO_DESC,Expands sound clue hearing range by 60% for 5s.,Memperluas jangkauan deteksi suara 60% selama 5 dtk.
+AB_DRILL_DESC,Halves reload time and tightens spread for 4s.,Mempercepat reload 2x dan merapatkan sebaran tembakan 4 dtk.
+AB_BRACE_DESC,Reduces incoming damage by 50% while braced for 3s.,Mengurangi damage masuk 50% selama 3 dtk.
+AB_FOCUS_DESC,Boosts vision range 30% and weapon range 25% for 5s.,Meningkatkan jarak pandang 30% dan jarak tembak 25% selama 5 dtk.
+AB_HUSH_DESC,Reduces footstep noise by 75% for 5s. Cancels on fire.,Mengurangi suara langkah 75% selama 5 dtk. Batal jika menembak.
+HUD_ALIVE,ALIVE,TERSISA
+HUD_ELIMS,ELIMS,ELIMINASI
+HUD_WAVE,WAVE,GELOMBANG
+HUD_ZONE_WAIT,ZONE CLOSES IN,ZONA MENUTUP
+HUD_ZONE_SHRINK,ZONE SHRINKING,ZONA MENYUSUT
+HUD_OUTSIDE_ZONE,OUTSIDE SAFE ZONE!,DI LUAR ZONA AMAN!
+HUD_RELOADING,RELOADING...,MENGISI ULANG...
+HUD_NO_AMMO,NO AMMO,AMUNISI HABIS
+HUD_INTERACT_DOOR,[E] DOOR,[E] PINTU
+HUD_INTERACT_LOOT,[E] OPEN CRATE,[E] BUKA PETI
+HUD_INTERACT_WEAPON,[E] SWAP WEAPON,[E] TUKAR SENJATA
+HUD_INTERACT_RELAY,[HOLD E] ACTIVATE RELAY,[TAHAN E] AKTIFKAN RELAI
+HUD_INTERACT_CACHE,[E] TAKE CACHE,[E] AMBIL SUPLAI
+HUD_OBJ_RELAY,ACTIVATE RELAY,AKTIFKAN RELAI
+HUD_OBJ_CACHE,RETRIEVE CACHE,AMBIL SUPLAI
+HUD_OBJ_EXTRACT,REACH EXTRACTION,CAPAI EKSTRAKSI
+HUD_INTRO_PREP,PREPARING DEPLOYMENT...,MEMPERSIAPKAN PENERJUNAN...
+RESULT_VICTORY,VICTORY,MENANG
+RESULT_DEFEAT,ELIMINATED,TERELIMINASI
+RESULT_RANK,RANK,PERINGKAT
+RESULT_COINS_EARNED,COINS EARNED,KOIN DIDAPAT
+SET_MASTER_VOL,Master Volume,Volume Utama
+SET_MUSIC_VOL,Music Volume,Volume Musik
+SET_SFX_VOL,SFX Volume,Volume Efek
+SET_UI_VOL,UI Volume,Volume UI
+SET_AIM_SENS,Aim Sensitivity,Sensitivitas Bidik
+SET_JOY_SCALE,Joystick Size,Ukuran Joystick
+SET_DEAD_ZONE,Joystick Dead Zone,Zona Mati Joystick
+SET_BTN_OPACITY,Button Opacity,Transparansi Tombol
+SET_VIBRATION,Vibration,Getar
+SET_LEFT_HANDED,Left-Handed Layout,Tata Letak Kidal
+SET_AIM_ASSIST,Aim Assist,Bantuan Bidik
+SET_AUTO_FIRE,Auto-Fire Assist,Tembak Otomatis
+SET_TARGET_FPS,Target FPS,Target FPS
+SET_LANGUAGE,Language,Bahasa
+ERR_SAVE_FUTURE,Save file was created by a newer version of Ashline. Session is read-only to protect your data.,File simpanan dibuat oleh versi Ashline yang lebih baru. Sesi bersifat baca-saja untuk melindungi data.
+ERR_SAVE_RECOVERED,Primary save was damaged and recovered from backup.,Simpanan utama rusak dan berhasil dipulihkan dari cadangan.
+SKIN_ASH_SLATE,Ash Slate,Abu Kelabu
+SKIN_RUST_RAIDER,Rust Raider,Karat Perompak
+SKIN_AMBER_WATCH,Amber Watch,Jaga Kuning
+SKIN_FROST_YARD,Frost Yard,Beku Halaman
+SKIN_MOSS_STALKER,Moss Stalker,Lumut Pengintai
+BTN_CHAR_TEST,CHARACTER TEST,UJI COBA KARAKTER
+SANDBOX_TITLE,CHARACTER PROVING GROUND — WREN (1:1 RIG),ARENA UJI COBA KARAKTER — WREN (RIG 1:1)
+SANDBOX_ZOOM,Zoom,Zoom Kamera
+SANDBOX_FOV_OFF,Lighting: Bright Inspect,Cahaya: Terang (Inspeksi)
+SANDBOX_FOV_ON,Lighting: Tactical FoV,Cahaya: Taktis FoV
+SANDBOX_AI_OFF,Bots: Static Dummies,Bot: Target Diam
+SANDBOX_AI_ON,Bots: Active Combat,Bot: AI Aktif
+SANDBOX_DEMO_MANUAL,Demo: Manual Control,Demo: Kontrol Manual
+SANDBOX_DEMO_WALK360,Demo: Walk + 360° Aim,Demo: Jalan + Putar 360°
+SANDBOX_DEMO_SNEAK,Demo: Sneak Crouch,Demo: Jalan Mengendap
+SANDBOX_DEMO_COMBAT,Demo: Fire & Reload,Demo: Tembak & Reload
+SANDBOX_BTN_SHOT,Fire Burst,Tembak
+SANDBOX_BTN_RELOAD,Reload Mag,Uji Reload
+SANDBOX_BTN_ABILITY,Echo Sense,Uji Skill
+SANDBOX_BTN_HIT,Test Hit Jolt,Uji Kena Hit
+SANDBOX_BTN_REFILL,Refill All,Isi Ulang Penuh
+SANDBOX_BTN_RESET,Reset Arena,Reset Arena
+SANDBOX_HINTS,WASD: Move | Shift: Sneak | Mouse: 360° Aim | LMB: Fire | R: Reload | Q: Skill | E: Door | 1/Tab: Swap | Wheel: Zoom | F1: Panel,WASD: Gerak | Shift: Endap | Mouse: Bidik 360° | Klik Kiri: Tembak | R: Reload | Q: Skill | E: Pintu | 1/Tab: Tukar | Scroll: Zoom | F1: Panel

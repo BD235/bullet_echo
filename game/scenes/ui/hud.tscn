@@ -1,0 +1,364 @@
+[gd_scene load_steps=13 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/hud.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/adapters/sound_clue_layer.gd" id="2"]
+[ext_resource type="Script" path="res://scripts/ui/virtual_joystick.gd" id="3"]
+[ext_resource type="Script" path="res://scripts/ui/touch_action_button.gd" id="4"]
+[ext_resource type="Texture2D" path="res://assets/ui/icons/ui_icon_hp.svg" id="5"]
+[ext_resource type="Texture2D" path="res://assets/ui/icons/ui_icon_armor.svg" id="6"]
+[ext_resource type="Texture2D" path="res://assets/ui/icons/ui_icon_pause.svg" id="7"]
+[ext_resource type="Texture2D" path="res://assets/ui/icons/ui_icon_fire.svg" id="8"]
+[ext_resource type="Texture2D" path="res://assets/ui/icons/ui_icon_reload.svg" id="9"]
+[ext_resource type="Texture2D" path="res://assets/ui/icons/ui_icon_ability.svg" id="10"]
+[ext_resource type="Texture2D" path="res://assets/ui/icons/ui_icon_interact.svg" id="11"]
+[ext_resource type="Texture2D" path="res://assets/ui/icons/ui_icon_swap.svg" id="12"]
+
+[node name="HUD" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1")
+
+[node name="SoundClueLayer" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("2")
+
+[node name="SafeMargin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 12
+
+[node name="Root" type="Control" parent="SafeMargin"]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="TopLeft" type="PanelContainer" parent="SafeMargin/Root"]
+layout_mode = 1
+offset_right = 260.0
+offset_bottom = 78.0
+
+[node name="StatsBox" type="VBoxContainer" parent="SafeMargin/Root/TopLeft"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="HPRow" type="HBoxContainer" parent="SafeMargin/Root/TopLeft/StatsBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="HPIcon" type="TextureRect" parent="SafeMargin/Root/TopLeft/StatsBox/HPRow"]
+custom_minimum_size = Vector2(22, 22)
+layout_mode = 2
+texture = ExtResource("5")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="HPBar" type="ProgressBar" parent="SafeMargin/Root/TopLeft/StatsBox/HPRow"]
+custom_minimum_size = Vector2(140, 18)
+layout_mode = 2
+size_flags_horizontal = 3
+value = 100.0
+show_percentage = false
+
+[node name="HPLabel" type="Label" parent="SafeMargin/Root/TopLeft/StatsBox/HPRow"]
+custom_minimum_size = Vector2(68, 0)
+layout_mode = 2
+text = "100 / 100"
+
+[node name="ArmorRow" type="HBoxContainer" parent="SafeMargin/Root/TopLeft/StatsBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="ArmorIcon" type="TextureRect" parent="SafeMargin/Root/TopLeft/StatsBox/ArmorRow"]
+custom_minimum_size = Vector2(22, 22)
+layout_mode = 2
+texture = ExtResource("6")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ArmorBar" type="ProgressBar" parent="SafeMargin/Root/TopLeft/StatsBox/ArmorRow"]
+custom_minimum_size = Vector2(140, 14)
+layout_mode = 2
+size_flags_horizontal = 3
+max_value = 50.0
+value = 0.0
+show_percentage = false
+
+[node name="ArmorLabel" type="Label" parent="SafeMargin/Root/TopLeft/StatsBox/ArmorRow"]
+custom_minimum_size = Vector2(68, 0)
+layout_mode = 2
+text = "0"
+
+[node name="TopRight" type="HBoxContainer" parent="SafeMargin/Root"]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -360.0
+offset_bottom = 86.0
+grow_horizontal = 0
+theme_override_constants/separation = 10
+alignment = 2
+
+[node name="InfoBox" type="VBoxContainer" parent="SafeMargin/Root/TopRight"]
+layout_mode = 2
+theme_override_constants/separation = 2
+
+[node name="AliveLabel" type="Label" parent="SafeMargin/Root/TopRight/InfoBox"]
+layout_mode = 2
+text = "ALIVE: 16 | ELIMS: 0"
+horizontal_alignment = 2
+
+[node name="ZoneLabel" type="Label" parent="SafeMargin/Root/TopRight/InfoBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.941, 0.627, 0.188, 1)
+text = "ZONE: 40s"
+horizontal_alignment = 2
+
+[node name="ModeLabel" type="Label" parent="SafeMargin/Root/TopRight/InfoBox"]
+visible = false
+layout_mode = 2
+text = "WAVE 1 / 6"
+horizontal_alignment = 2
+
+[node name="PauseButton" type="Button" parent="SafeMargin/Root/TopRight"]
+custom_minimum_size = Vector2(44, 44)
+layout_mode = 2
+size_flags_vertical = 0
+icon = ExtResource("7")
+expand_icon = true
+
+[node name="OutsideZoneBanner" type="Label" parent="SafeMargin/Root"]
+visible = false
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -160.0
+offset_top = 12.0
+offset_right = 160.0
+offset_bottom = 44.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(1, 0.353, 0.235, 1)
+theme_override_font_sizes/font_size = 22
+text = "OUTSIDE SAFE ZONE!"
+horizontal_alignment = 1
+
+[node name="IntroBanner" type="Label" parent="SafeMargin/Root"]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -220.0
+offset_top = -120.0
+offset_right = 220.0
+offset_bottom = -80.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.941, 0.627, 0.188, 1)
+theme_override_font_sizes/font_size = 24
+text = "PREPARING DEPLOYMENT..."
+horizontal_alignment = 1
+
+[node name="InteractPrompt" type="Label" parent="SafeMargin/Root"]
+visible = false
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -150.0
+offset_top = -120.0
+offset_right = 150.0
+offset_bottom = -88.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.949, 0.757, 0.306, 1)
+theme_override_font_sizes/font_size = 20
+text = "[E] INTERACT"
+horizontal_alignment = 1
+
+[node name="BottomRight" type="HBoxContainer" parent="SafeMargin/Root"]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -330.0
+offset_top = -100.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_constants/separation = 10
+alignment = 2
+
+[node name="AbilityPanel" type="PanelContainer" parent="SafeMargin/Root/BottomRight"]
+custom_minimum_size = Vector2(110, 74)
+layout_mode = 2
+size_flags_vertical = 8
+
+[node name="AbilityCDLabel" type="Label" parent="SafeMargin/Root/BottomRight/AbilityPanel"]
+layout_mode = 2
+text = "[Q] READY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="WeaponPanel" type="PanelContainer" parent="SafeMargin/Root/BottomRight"]
+custom_minimum_size = Vector2(190, 88)
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="SafeMargin/Root/BottomRight/WeaponPanel"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="WeaponName" type="Label" parent="SafeMargin/Root/BottomRight/WeaponPanel/VBox"]
+layout_mode = 2
+text = "Wasp SMG"
+
+[node name="AmmoLabel" type="Label" parent="SafeMargin/Root/BottomRight/WeaponPanel/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "32 / 160"
+
+[node name="ReloadBar" type="ProgressBar" parent="SafeMargin/Root/BottomRight/WeaponPanel/VBox"]
+visible = false
+custom_minimum_size = Vector2(0, 8)
+layout_mode = 2
+show_percentage = false
+
+[node name="NoAmmoLabel" type="Label" parent="SafeMargin/Root/BottomRight/WeaponPanel/VBox"]
+visible = false
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.353, 0.235, 1)
+text = "NO AMMO"
+
+[node name="TouchLayer" type="Control" parent="SafeMargin/Root"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="BtnFire" type="Control" parent="SafeMargin/Root/TouchLayer"]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -124.0
+offset_top = -220.0
+offset_right = -24.0
+offset_bottom = -120.0
+grow_horizontal = 0
+grow_vertical = 0
+script = ExtResource("4")
+icon_texture = ExtResource("8")
+
+[node name="BtnReload" type="Control" parent="SafeMargin/Root/TouchLayer"]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -210.0
+offset_top = -170.0
+offset_right = -138.0
+offset_bottom = -98.0
+grow_horizontal = 0
+grow_vertical = 0
+script = ExtResource("4")
+icon_texture = ExtResource("9")
+
+[node name="BtnAbility" type="Control" parent="SafeMargin/Root/TouchLayer"]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -114.0
+offset_top = -316.0
+offset_right = -36.0
+offset_bottom = -238.0
+grow_horizontal = 0
+grow_vertical = 0
+script = ExtResource("4")
+icon_texture = ExtResource("10")
+
+[node name="BtnInteract" type="Control" parent="SafeMargin/Root/TouchLayer"]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -210.0
+offset_top = -260.0
+offset_right = -138.0
+offset_bottom = -188.0
+grow_horizontal = 0
+grow_vertical = 0
+script = ExtResource("4")
+icon_texture = ExtResource("11")
+
+[node name="BtnSwap" type="Control" parent="SafeMargin/Root/TouchLayer"]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -290.0
+offset_top = -185.0
+offset_right = -226.0
+offset_bottom = -121.0
+grow_horizontal = 0
+grow_vertical = 0
+script = ExtResource("4")
+icon_texture = ExtResource("12")
+
+[node name="LeftJoystick" type="Control" parent="SafeMargin/Root/TouchLayer"]
+layout_mode = 1
+anchor_top = 0.3
+anchor_right = 0.5
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("3")
+
+[node name="RightJoystick" type="Control" parent="SafeMargin/Root/TouchLayer"]
+layout_mode = 1
+anchor_left = 0.5
+anchor_top = 0.3
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("3")
